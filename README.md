@@ -1,0 +1,72 @@
+# SchemaShift
+
+Fine-tuning small language models for text-to-SQL: accuracy, robustness and inference cost.
+
+## Question
+
+Can a small fine-tuned model approach the execution accuracy of a larger model at a lower inference cost per correct answer? And how much accuracy does each model keep when the schema presentation changes?
+
+A question that looks easy on a benchmark can get harder when the relevant table sits among unrelated ones, or when column names say little about their content. SchemaShift tests whether fine-tuning on clean schemas improves accuracy while making the model more sensitive to such changes. A mixed or negative result is still a useful result.
+
+## Setup
+
+The task is to generate SQL from a database schema and a natural language question. Data comes from [Spider 1.0](https://yale-lily.github.io/spider) and answers are checked by executing the SQL on the SQLite databases.
+
+Three instruction-tuned models from the Mistral family are compared:
+
+| Label | Model | Role |
+|---|---|---|
+| A | Small model (~3B), as released | Control |
+| B | Model A with a LoRA adapter trained on Spider | Specialised model |
+| C | Larger model (~7-8B), as released | Reference |
+
+Data splits:
+- **Training**: the official Spider training split, minus the validation databases.
+- **Validation**: whole databases held out from training, used for all tuning decisions.
+- **Final evaluation**: the official development split, run once after everything is frozen.
+
+## Experiments
+
+- **E1, quality**: execution accuracy of A, B and C on the full development split, broken down by query features (joins, nesting, aggregations).
+- **E2, robustness to messy schemas**: the same ~200 development examples with four schema presentations: clean, shuffled table and column order, distractor tables from other databases, and neutral renaming (`t1`, `c1`, ...). Renaming can remove information, so it is reported separately.
+- **E3, latency and cost**: median and P95 generation time, and estimated GPU cost per 1,000 correct answers.
+
+Results come with 95% confidence intervals from a bootstrap over databases.
+
+## Repository layout
+
+```
+data/          raw Spider data and processed examples (not in Git)
+notebooks/     01_exploration.ipynb, 02_results.ipynb (planned)
+src/           dataset, prompts, perturbations, training, inference, evaluation, metrics
+results/       metrics and figures (raw predictions stay private)
+checkpoints/   LoRA adapters (not in Git)
+docs/          proposal, architecture, lab notebook
+```
+
+Only some of this exists so far, the rest is added as each step needs it.
+
+## Workflow
+
+Development and scoring happen on a Mac. Training and generation run on a rented GPU. The two sides only exchange a JSONL file of predictions, so scoring and charts can be redone without another GPU run.
+
+## Setup
+
+```
+uv sync
+```
+
+Download Spider 1.0 and place it in `data/raw/spider/` (it should contain `train_spider.json`, `train_others.json`, `tables.json` and `database/`). The data is not tracked in Git.
+
+## Status
+
+- [x] Dataset exploration (`notebooks/01_exploration.ipynb`)
+- [ ] Data preparation, prompts and schema perturbations
+- [ ] SQL execution scoring
+- [ ] Baselines for models A and C
+- [ ] LoRA training of model B
+- [ ] Final evaluation, analysis and report
+
+## Author
+
+Hissein Doudou
