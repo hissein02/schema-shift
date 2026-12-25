@@ -1,10 +1,10 @@
 [project]
 name = "schema-shift"
 version = "0.1.0"
-description = "Add your description here"
+description = "Fine-tuning small language models for text-to-SQL: accuracy, robustness to schema changes and inference cost"
 readme = "README.md"
 authors = [
-    { name = "Hissein", email = "hisseindoudou10@gmail.com" }
+    { name = "Hissein Doudou" }
 ]
 requires-python = ">=3.14"
 dependencies = [
