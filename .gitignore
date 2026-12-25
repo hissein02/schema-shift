@@ -1,0 +1,42 @@
+# Python-generated files
+__pycache__/
+*.py[oc]
+build/
+dist/
+wheels/
+*.egg-info/
+
+# Virtual environments
+.venv/
+.env
+
+# Dataset
+data/raw/*
+!data/raw/.gitkeep
+
+data/processed/*
+!data/processed/.gitkeep
+
+# Model weights and checkpoints
+checkpoints/
+*.safetensors
+*.pt
+*.pth
+*.ckpt
+
+# Generated predictions
+results/predictions/
+
+# Training logs and cache
+logs/
+runs/
+.cache/
+
+# Development tools
+.ipynb_checkpoints/
+.pytest_cache/
+.ruff_cache/
+.vscode/
+
+# macOS
+.DS_Store
