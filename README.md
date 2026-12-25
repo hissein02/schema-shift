@@ -25,6 +25,10 @@ Data splits:
 - **Validation**: 15 whole databases held out from training (863 examples, about 10%), used for all tuning decisions. They were picked with a fixed seed (42), and the database IDs are in `data/splits/`.
 - **Final evaluation**: the official development split, run once after everything is frozen.
 
+## Prompt format
+
+Every model gets the same zero-shot chat prompt: a fixed system message, then the schema (one table per line with column types and `PK` markers, followed by the foreign keys) and the question. The Ministral chat templates are used as they ship with the checkpoints, and the 3B and 8B tokenizers give identical tokens. A typical prompt is about 300 tokens. The longest, `baseball_1`, is about 2,000. Training sequences all fit in 2048 tokens, and 256 new tokens is enough for generation.
+
 ## Experiments
 
 - **E1, quality**: execution accuracy of A, B and C on the full development split, broken down by query features (joins, nesting, aggregations).
@@ -37,7 +41,7 @@ Results come with 95% confidence intervals from a bootstrap over databases.
 
 ```
 data/          raw Spider data (not in Git) and data/splits/ with the train and validation database IDs
-notebooks/     01_exploration, 02_data_preparation, 03_results (planned)
+notebooks/     01_exploration, 02_data_preparation, 03_prompt_construction, 04_results (planned)
 src/           dataset, prompts, perturbations, training, inference, evaluation, metrics
 results/       metrics and figures (raw predictions stay private)
 checkpoints/   LoRA adapters (not in Git)
@@ -62,7 +66,8 @@ Download Spider 1.0 and place it in `data/raw/spider/` (it should contain `train
 
 - [x] Dataset exploration (`notebooks/01_exploration.ipynb`)
 - [x] Training and validation split by database (`notebooks/02_data_preparation.ipynb`)
-- [ ] Prompts and schema perturbations
+- [x] Prompt format and token lengths (`notebooks/03_prompt_construction.ipynb`)
+- [ ] Schema perturbations
 - [ ] SQL execution scoring
 - [ ] Baselines for models A and C
 - [ ] LoRA training of model B
