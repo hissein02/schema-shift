@@ -1,5 +1,6 @@
 """Execute SQL queries and score predictions with execution accuracy."""
 
+import re
 import sqlite3
 import time
 from collections import Counter
@@ -75,21 +76,45 @@ def compare_results(reference: list, prediction: list, order_matters: bool = Fal
     return False
 
 
+def normalise_sql(query: str) -> str:
+    """Strip whitespace and remove the Markdown fence when the whole answer is one fenced block."""
+    query = query.strip()
+    match = re.fullmatch(r"```(?:sql|sqlite)?[ \t]*\n(.*?)\n?```", query, re.IGNORECASE | re.DOTALL)
+    if match and "```" not in match.group(1):
+        return match.group(1).strip()
+    return query
+
+
 def evaluate_prediction(db_path: str, reference_sql: str, predicted_sql: str,
                         prediction_db_path: str | None = None) -> dict:
-    """Score a prediction: 1 if it returns the reference result, 0 otherwise, None if the reference fails."""
+    """Score a prediction as given (raw) and after normalise_sql. None if the reference fails."""
+    normalised_sql = normalise_sql(predicted_sql)
+    fence_removed = normalised_sql != predicted_sql.strip()
+
     ref_status, reference = execute_query(db_path, reference_sql)
     if ref_status != "ok":
-        return {"score": None, "status": "reference_" + ref_status}
-
-    pred_status, prediction = execute_query(prediction_db_path or db_path, predicted_sql)
-    if pred_status != "ok":
-        return {"score": 0, "status": pred_status}
+        status = "reference_" + ref_status
+        return {"raw_score": None, "score": None, "raw_status": status, "status": status,
+                "fence_removed": fence_removed}
 
     order_matters = "order by" in reference_sql.lower()
-    if compare_results(reference, prediction, order_matters):
-        return {"score": 1, "status": "correct"}
-    return {"score": 0, "status": "wrong_result"}
+
+    def score(sql):
+        status, prediction = execute_query(prediction_db_path or db_path, sql)
+        if status != "ok":
+            return 0, status
+        if compare_results(reference, prediction, order_matters):
+            return 1, "correct"
+        return 0, "wrong_result"
+
+    raw_score, raw_status = score(predicted_sql)
+    if normalised_sql == predicted_sql:
+        norm_score, norm_status = raw_score, raw_status
+    else:
+        norm_score, norm_status = score(normalised_sql)
+
+    return {"raw_score": raw_score, "score": norm_score, "raw_status": raw_status, "status": norm_status,
+            "fence_removed": fence_removed}
 
 
 def make_renamed_db(db_path: str, mapping: dict, new_path: str) -> None:
