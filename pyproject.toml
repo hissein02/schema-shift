@@ -7,7 +7,14 @@ authors = [
     { name = "Hissein", email = "hisseindoudou10@gmail.com" }
 ]
 requires-python = ">=3.14"
-dependencies = []
+dependencies = [
+    "jinja2>=3.1.6",
+    "matplotlib>=3.11.2",
+    "pandas>=3.1.2",
+    "seaborn>=0.13.2",
+    "sqlglot>=30.41.0",
+    "transformers>=5.27.1",
+]
 
 [project.scripts]
 schema-shift = "schema_shift:main"
@@ -15,3 +22,10 @@ schema-shift = "schema_shift:main"
 [build-system]
 requires = ["uv_build>=0.13.1,<0.14.0"]
 build-backend = "uv_build"
+
+[dependency-groups]
+dev = [
+    "ipykernel>=7.4.0",
+    "pytest>=9.2.0",
+    "ruff>=0.17.8",
+]
