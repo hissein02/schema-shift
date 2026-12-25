@@ -21,8 +21,8 @@ Three instruction-tuned models from the Mistral family are compared:
 | C | Larger model (~7-8B), as released | Reference |
 
 Data splits:
-- **Training**: the official Spider training split, minus the validation databases.
-- **Validation**: whole databases held out from training, used for all tuning decisions.
+- **Training**: the official Spider training split, minus the validation databases (131 databases, 7,796 examples).
+- **Validation**: 15 whole databases held out from training (863 examples, about 10%), used for all tuning decisions. They were picked with a fixed seed (42), and the database IDs are in `data/splits/`.
 - **Final evaluation**: the official development split, run once after everything is frozen.
 
 ## Experiments
@@ -36,8 +36,8 @@ Results come with 95% confidence intervals from a bootstrap over databases.
 ## Repository layout
 
 ```
-data/          raw Spider data and processed examples (not in Git)
-notebooks/     01_exploration.ipynb, 02_results.ipynb (planned)
+data/          raw Spider data (not in Git) and data/splits/ with the train and validation database IDs
+notebooks/     01_exploration, 02_data_preparation, 03_results (planned)
 src/           dataset, prompts, perturbations, training, inference, evaluation, metrics
 results/       metrics and figures (raw predictions stay private)
 checkpoints/   LoRA adapters (not in Git)
@@ -61,7 +61,8 @@ Download Spider 1.0 and place it in `data/raw/spider/` (it should contain `train
 ## Status
 
 - [x] Dataset exploration (`notebooks/01_exploration.ipynb`)
-- [ ] Data preparation, prompts and schema perturbations
+- [x] Training and validation split by database (`notebooks/02_data_preparation.ipynb`)
+- [ ] Prompts and schema perturbations
 - [ ] SQL execution scoring
 - [ ] Baselines for models A and C
 - [ ] LoRA training of model B
