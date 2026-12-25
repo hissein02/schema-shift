@@ -10,12 +10,13 @@ wheels/
 .venv/
 .env
 
-# Dataset
-data/raw/*
-!data/raw/.gitkeep
+# Project guidelines (PDFs)
+Guidelines/
 
-data/processed/*
-!data/processed/.gitkeep
+# Dataset (data/splits/ is tracked)
+data/raw/
+
+data/processed/
 
 # Model weights and checkpoints
 checkpoints/
@@ -34,6 +35,7 @@ runs/
 
 # Development tools
 .ipynb_checkpoints/
+.virtual_documents/
 .pytest_cache/
 .ruff_cache/
 .vscode/
