@@ -1,0 +1,13 @@
+{
+ "selected_checkpoint": "checkpoint-488",
+ "epoch": 2.0,
+ "optimiser_update": 488,
+ "base_model": "mistralai/Ministral-3-3B-Instruct-2512-BF16",
+ "base_model_revision": "ef287ce8b4b5f858eaf679e9d6402265beb8624f",
+ "adapter_sha256": "12e969ca3b9c8bb28213eb5ff6b288792fc6fd12595e880bfa1600b5088dfeba",
+ "validation_loss": 0.3208809494972229,
+ "normalised_execution_accuracy_pct": 68.2502896871379,
+ "correct_predictions": 589,
+ "evaluated_examples": 863,
+ "selection_criterion": "highest normalised execution accuracy on the clean validation split, lower validation loss if tied"
+}
