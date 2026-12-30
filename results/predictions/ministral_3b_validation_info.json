@@ -1,0 +1,16 @@
+{
+ "model": "mistralai/Ministral-3-3B-Instruct-2512-BF16",
+ "revision": "ef287ce8b4b5f858eaf679e9d6402265beb8624f",
+ "gpu": "NVIDIA A40",
+ "pytorch": "2.16.0+cu132",
+ "cuda": "13.2",
+ "transformers": "5.27.1",
+ "precision": "bfloat16",
+ "decoding": "greedy",
+ "batch_size": 1,
+ "max_new_tokens": 256,
+ "context_budget": 4096,
+ "condition": "clean",
+ "warmup_requests": 5,
+ "sample_seed": 42
+}

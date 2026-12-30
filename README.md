@@ -33,6 +33,8 @@ Every model gets the same zero-shot chat prompt: a fixed system message, then th
 
 A prediction is correct if it returns the same result as the reference query on the original SQLite database (execution accuracy). Predictions run on read-only connections with a timeout, and invalid SQL, empty predictions and timeouts count as failures. Row order only matters if the reference has an `ORDER BY`, duplicate rows are counted and columns can be in a different order. The comparison is adapted from the [Spider test-suite evaluator](https://github.com/taoyds/test-suite-sql-eval), but it is not identical to it (for example `DISTINCT` is kept), and Test Suite Accuracy is not implemented, so a wrong query can still match by chance on a single database. For renamed tables, the prediction runs on a temporary copy of the database with renamed tables, so no SQL is rewritten.
 
+Models often wrap their SQL in a Markdown code fence even when told not to, and SQLite rejects the fence. Every prediction is therefore scored twice: as written (raw) and after removing a fence that encloses the whole answer (normalised). Nothing else is cleaned. Normalised execution accuracy is the main metric, and raw accuracy and the fence rate are diagnostics.
+
 ## Experiments
 
 - **E1, quality**: execution accuracy of A, B and C on the full development split, broken down by query features (joins, nesting, aggregations).
@@ -41,13 +43,34 @@ A prediction is correct if it returns the same result as the reference query on 
 
 Results come with 95% confidence intervals from a bootstrap over databases.
 
+## Baseline results
+
+Models A and C, before any fine-tuning, on the 863 clean validation questions (greedy decoding, BF16, one request at a time on an NVIDIA A40). Details are in `notebooks/06_baseline_inference.ipynb` and `notebooks/07_baseline_evaluation.ipynb`.
+
+| | A: Ministral 3B | C: Ministral 8B |
+|---|---|---|
+| Normalised execution accuracy | 53.5% | 62.7% |
+| Raw execution accuracy | 2.1% | 33.0% |
+| Predictions inside a Markdown fence | 96.4% | 54.6% |
+| Median / P95 latency | 1.36 s / 2.83 s | 1.74 s / 3.72 s |
+| Total generation time | 21.0 min | 26.7 min |
+| Cost per 1,000 correct answers | $0.45 | $0.48 |
+
+- The 8B is 9.2 points better (79 more correct predictions), and the 3B is only 7.8% cheaper per correct answer even though its median latency is 21% lower, because it is wrong more often. The cost uses an A40 price of $0.59 per hour and covers generation only, for one request at a time.
+- Both models ignore the "SQL only" instruction often, so the raw accuracy mostly measures formatting.
+- `GROUP BY` and `ORDER BY` queries are the hardest for both models, and set operations have the largest gap between them. Schema size alone does not explain the differences between databases.
+- 82% of the 3B failures are queries that run and return a wrong result, and only 71 are execution errors.
+- One validation reference (`baseball_1`, awards in 1960 and 1961) looks wrong, because it joins two tables without a condition. It was left unchanged.
+
+These are single runs on the validation split, with no confidence intervals yet. The summary table is in `results/metrics/baseline_validation.csv`.
+
 ## Repository layout
 
 ```
 data/          raw Spider data (not in Git) and data/splits/ with the train and validation database IDs
-notebooks/     01_exploration, 02_data_preparation, 03_prompt_construction, 04_schema_perturbations, 05_sql_evaluation, 06_results (planned)
-src/           dataset, prompts, perturbations, evaluation (training, inference and metrics to come)
-results/       metrics and figures (raw predictions stay private)
+notebooks/     01_exploration, 02_data_preparation, 03_prompt_construction, 04_schema_perturbations, 05_sql_evaluation, 06_baseline_inference, 07_baseline_evaluation
+src/           dataset, prompts, perturbations, evaluation, inference (training to come)
+results/       metrics, figures and the baseline predictions (results/predictions)
 checkpoints/   LoRA adapters (not in Git)
 docs/          proposal, architecture, lab notebook
 ```
@@ -73,7 +96,7 @@ Download Spider 1.0 and place it in `data/raw/spider/` (it should contain `train
 - [x] Prompt format and token lengths (`notebooks/03_prompt_construction.ipynb`)
 - [x] Schema perturbations: distractor tables and renamed tables (`notebooks/04_schema_perturbations.ipynb`)
 - [x] SQL execution scoring (`notebooks/05_sql_evaluation.ipynb`)
-- [ ] Baselines for models A and C
+- [x] Baseline inference and evaluation of models A and C (`notebooks/06_baseline_inference.ipynb`, `notebooks/07_baseline_evaluation.ipynb`)
 - [ ] LoRA training of model B
 - [ ] Final evaluation, analysis and report
 

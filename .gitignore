@@ -25,9 +25,6 @@ checkpoints/
 *.pth
 *.ckpt
 
-# Generated predictions
-results/predictions/
-
 # Training logs and cache
 logs/
 runs/
