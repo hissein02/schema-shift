@@ -14,11 +14,11 @@ The task is to generate SQL from a database schema and a natural language questi
 
 Three instruction-tuned models from the Mistral family are compared:
 
-| Label | Model | Role |
+| Model | Description | Role |
 |---|---|---|
-| A | Small model (~3B), as released | Control |
-| B | Model A with a LoRA adapter trained on Spider | Specialised model |
-| C | Larger model (~7-8B), as released | Reference |
+| Ministral 3B | `Ministral-3-3B-Instruct-2512-BF16`, as released | Control |
+| Ministral 3B LoRA | Ministral 3B with a LoRA adapter trained on Spider | Specialised model |
+| Ministral 8B | `Ministral-3-8B-Instruct-2512-BF16`, as released | Reference |
 
 Data splits:
 - **Training**: the official Spider training split, minus the validation databases (131 databases, 7,796 examples).
@@ -37,7 +37,7 @@ Models often wrap their SQL in a Markdown code fence even when told not to, and 
 
 ## Experiments
 
-- **E1, quality**: execution accuracy of A, B and C on the full development split, broken down by query features (joins, nesting, aggregations).
+- **E1, quality**: execution accuracy of Ministral 3B, Ministral 3B LoRA and Ministral 8B on the full development split, broken down by query features (joins, nesting, aggregations).
 - **E2, robustness to schema changes**: the same ~200 development examples under five conditions, each changing one thing: clean, +3, +5 or +10 distractor tables from other databases (three random seeds, 42, 123 and 456, with cumulative selections), and neutral table names (`t1`, `t2`, ...) with the column names kept. Renaming can remove information, so it is reported separately from the distractors. The perturbations are only used at evaluation time, never in training. Longer prompts also mean more input tokens, which matters when reading the latency results.
 - **E3, latency and cost**: median and P95 generation time, and estimated GPU cost per 1,000 correct answers.
 
@@ -45,9 +45,9 @@ Results come with 95% confidence intervals from a bootstrap over databases.
 
 ## Baseline results
 
-Models A and C, before any fine-tuning, on the 863 clean validation questions (greedy decoding, BF16, one request at a time on an NVIDIA A40). Details are in `notebooks/06_baseline_inference.ipynb` and `notebooks/07_baseline_evaluation.ipynb`.
+Ministral 3B and 8B, before any fine-tuning, on the 863 clean validation questions (greedy decoding, BF16, one request at a time on an NVIDIA A40). Details are in `notebooks/06_baseline_inference.ipynb` and `notebooks/07_baseline_evaluation.ipynb`.
 
-| | A: Ministral 3B | C: Ministral 8B |
+| | Ministral 3B | Ministral 8B |
 |---|---|---|
 | Normalised execution accuracy | 53.5% | 62.7% |
 | Raw execution accuracy | 2.1% | 33.0% |
@@ -66,7 +66,7 @@ These are single runs on the validation split, with no confidence intervals yet.
 
 ## Fine-tuning results
 
-Model B is model A (Ministral 3B, same pinned revision) with a LoRA adapter trained on the 7,796 training examples (`notebooks/08_finetuning_preparation.ipynb`, `notebooks/09_lora_finetuning.ipynb`). The loss is computed on the SQL answer only, which is 10.7% of the training tokens.
+Ministral 3B LoRA is Ministral 3B (same pinned revision) with a LoRA adapter trained on the 7,796 training examples (`notebooks/08_finetuning_preparation.ipynb`, `notebooks/09_lora_finetuning.ipynb`). The loss is computed on the SQL answer only, which is 10.7% of the training tokens.
 
 | Setting | Value |
 |---|---|
@@ -151,9 +151,9 @@ Download Spider 1.0 and place it in `data/raw/spider/` (it should contain `train
 - [x] Prompt format and token lengths (`notebooks/03_prompt_construction.ipynb`)
 - [x] Schema perturbations: distractor tables and renamed tables (`notebooks/04_schema_perturbations.ipynb`)
 - [x] SQL execution scoring (`notebooks/05_sql_evaluation.ipynb`)
-- [x] Baseline inference and evaluation of models A and C (`notebooks/06_baseline_inference.ipynb`, `notebooks/07_baseline_evaluation.ipynb`)
-- [x] LoRA training of model B (`notebooks/08_finetuning_preparation.ipynb`, `notebooks/09_lora_finetuning.ipynb`)
-- [x] Inference and evaluation of model B on the validation split (`notebooks/10_lora_inference.ipynb`, `notebooks/11_lora_evaluation.ipynb`)
+- [x] Baseline inference and evaluation of Ministral 3B and 8B (`notebooks/06_baseline_inference.ipynb`, `notebooks/07_baseline_evaluation.ipynb`)
+- [x] LoRA training of Ministral 3B (`notebooks/08_finetuning_preparation.ipynb`, `notebooks/09_lora_finetuning.ipynb`)
+- [x] Inference and evaluation of Ministral 3B LoRA on the validation split (`notebooks/10_lora_inference.ipynb`, `notebooks/11_lora_evaluation.ipynb`)
 - [ ] Final evaluation, analysis and report
 
 ## Author
