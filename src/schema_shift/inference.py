@@ -105,7 +105,10 @@ def get_revision(model_id: str, output_path) -> str:
 
 
 def check_experiment(info: dict, output_path) -> None:
-    """Save the metadata of a new experiment, or check that a resumed one uses the same settings."""
+    """Save the metadata of a new experiment, or check that a resumed one uses the same settings.
+
+    For a LoRA experiment, the adapter_* keys (checkpoint, step, hash...) are compared too.
+    """
     path = info_path(output_path)
 
     if not read_saved(output_path):
@@ -116,10 +119,12 @@ def check_experiment(info: dict, output_path) -> None:
         raise ValueError(f"{output_path} has predictions but {path} is missing")
 
     saved = json.load(open(path))
-    for key in ["model", "revision", "gpu", "precision", "decoding", "batch_size",
-                "max_new_tokens", "context_budget", "condition"]:
-        if saved.get(key) != info[key]:
-            raise ValueError(f"Can't resume {output_path}: {key} was {saved.get(key)!r}, now it is {info[key]!r}")
+    keys = ["model", "revision", "gpu", "precision", "decoding", "batch_size",
+            "max_new_tokens", "context_budget", "condition"]
+    keys += sorted(k for k in set(saved) | set(info) if k.startswith("adapter_"))  # only LoRA experiments have them
+    for key in keys:
+        if saved.get(key) != info.get(key):
+            raise ValueError(f"Can't resume {output_path}: {key} was {saved.get(key)!r}, now it is {info.get(key)!r}")
 
 
 def run_inference(model, tokenizer, df: pd.DataFrame, schemas: dict, model_id: str, output_path: str,
