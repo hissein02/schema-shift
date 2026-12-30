@@ -64,12 +64,38 @@ Models A and C, before any fine-tuning, on the 863 clean validation questions (g
 
 These are single runs on the validation split, with no confidence intervals yet. The summary table is in `results/metrics/baseline_validation.csv`.
 
+## Fine-tuning results
+
+Model B is model A (Ministral 3B, same pinned revision) with a LoRA adapter trained on the 7,796 training examples (`notebooks/08_finetuning_preparation.ipynb`, `notebooks/09_lora_finetuning.ipynb`). The loss is computed on the SQL answer only, which is 10.7% of the training tokens.
+
+| Setting | Value |
+|---|---|
+| LoRA | rank 16, alpha 32, dropout 0.05, on the 7 attention and MLP projections of the 26 language-model layers (the vision tower is not touched) |
+| Trainable parameters | 24.7 M (0.64% of the model) |
+| Epochs / optimiser updates | 2 / 488 (effective batch size 32 = 4 x 8 accumulation) |
+| Optimiser | AdamW, learning rate 1e-4, cosine schedule, 5% warm-up, weight decay 0.01, gradient clipping at 1.0 |
+| Precision / seed | BF16 / 42 |
+| Hardware / duration | one NVIDIA H100 80 GB, 14.8 min (887 s), no interruption |
+
+| | Epoch 1 | Epoch 2 |
+|---|---|---|
+| Validation loss | 0.279 | 0.321 |
+
+- The training loss falls from 1.14 (first logged step) to 0.04 at the end. The mean over the whole run is 0.118.
+- The validation loss is higher after epoch 2 than after epoch 1 while the training loss keeps falling, which points to some overfitting to the training databases. The saved adapter is the one from the end of epoch 2, not the epoch 1 one.
+- Validation loss does not measure execution accuracy, so it cannot say whether B beats A. That needs the generation and scoring on the validation questions, which is the next step.
+- Training ran on an H100, unlike the baseline inference (A40). The training time says nothing about inference cost, which will be measured on the A40.
+
+![Training and validation loss, and learning rate](results/figures/lora_training_curves.png)
+
+The log is in `results/metrics/lora_training_log.csv`. The adapter is in `checkpoints/ministral_3b_lora/final/` and is not in Git.
+
 ## Repository layout
 
 ```
 data/          raw Spider data (not in Git) and data/splits/ with the train and validation database IDs
-notebooks/     01_exploration, 02_data_preparation, 03_prompt_construction, 04_schema_perturbations, 05_sql_evaluation, 06_baseline_inference, 07_baseline_evaluation
-src/           dataset, prompts, perturbations, evaluation, inference (training to come)
+notebooks/     01_exploration, 02_data_preparation, 03_prompt_construction, 04_schema_perturbations, 05_sql_evaluation, 06_baseline_inference, 07_baseline_evaluation, 08_finetuning_preparation, 09_lora_finetuning
+src/           dataset, prompts, perturbations, evaluation, inference, training
 results/       metrics, figures and the baseline predictions (results/predictions)
 checkpoints/   LoRA adapters (not in Git)
 docs/          proposal, architecture, lab notebook
@@ -97,7 +123,8 @@ Download Spider 1.0 and place it in `data/raw/spider/` (it should contain `train
 - [x] Schema perturbations: distractor tables and renamed tables (`notebooks/04_schema_perturbations.ipynb`)
 - [x] SQL execution scoring (`notebooks/05_sql_evaluation.ipynb`)
 - [x] Baseline inference and evaluation of models A and C (`notebooks/06_baseline_inference.ipynb`, `notebooks/07_baseline_evaluation.ipynb`)
-- [ ] LoRA training of model B
+- [x] LoRA training of model B (`notebooks/08_finetuning_preparation.ipynb`, `notebooks/09_lora_finetuning.ipynb`)
+- [ ] Inference and evaluation of model B on the validation split
 - [ ] Final evaluation, analysis and report
 
 ## Author
