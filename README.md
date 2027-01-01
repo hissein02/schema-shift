@@ -31,14 +31,14 @@ Every model gets the same zero-shot chat prompt: a fixed system message, then th
 
 ## Evaluation
 
-A prediction is correct if it returns the same result as the reference query on the original SQLite database (execution accuracy). Predictions run on read-only connections with a timeout, and invalid SQL, empty predictions and timeouts count as failures. Row order only matters if the reference has an `ORDER BY`, duplicate rows are counted and columns can be in a different order. The comparison is adapted from the [Spider test-suite evaluator](https://github.com/taoyds/test-suite-sql-eval), but it is not identical to it (for example `DISTINCT` is kept), and Test Suite Accuracy is not implemented, so a wrong query can still match by chance on a single database. For renamed tables, the prediction runs on a temporary copy of the database with renamed tables, so no SQL is rewritten.
+A prediction is correct if it returns the same result as the reference query on the original SQLite database (execution accuracy). Predictions run on read-only connections with a timeout, and invalid SQL, empty predictions and timeouts count as failures. Row order only matters if the reference has an `ORDER BY`, duplicate rows are counted and columns can be in a different order. The comparison is adapted from the [Spider test-suite evaluator](https://github.com/taoyds/test-suite-sql-eval), but it is not identical to it (for example `DISTINCT` is kept), and Test Suite Accuracy is not implemented, so a wrong query can still match by chance on a single database. For renamed tables, the prediction runs on a temporary copy of the database with renamed tables, so no SQL is rewritten. Internal SQLite tables (`sqlite_sequence` in `world_1`) keep their names.
 
 Models often wrap their SQL in a Markdown code fence even when told not to, and SQLite rejects the fence. Every prediction is therefore scored twice: as written (raw) and after removing a fence that encloses the whole answer (normalised). Nothing else is cleaned. Normalised execution accuracy is the main metric, and raw accuracy and the fence rate are diagnostics.
 
 ## Experiments
 
 - **E1, quality**: execution accuracy of Ministral 3B, Ministral 3B LoRA and Ministral 8B on the full development split, broken down by query features (joins, nesting, aggregations).
-- **E2, robustness to schema changes**: the same ~200 development examples under five conditions, each changing one thing: clean, +3, +5 or +10 distractor tables from other databases (three random seeds, 42, 123 and 456, with cumulative selections), and neutral table names (`t1`, `t2`, ...) with the column names kept. Renaming can remove information, so it is reported separately from the distractors. The perturbations are only used at evaluation time, never in training. Longer prompts also mean more input tokens, which matters when reading the latency results.
+- **E2, robustness to schema changes**: all 1,034 development examples under five conditions, each changing one thing: clean, +3, +5 or +10 distractor tables from other databases (three random seeds, 42, 123 and 456, with cumulative selections), and neutral table names (`t1`, `t2`, ...) with the column names kept. Renaming can remove information, so it is reported separately from the distractors. The perturbations are only used at evaluation time, never in training. Longer prompts also mean more input tokens, which matters when reading the latency results.
 - **E3, latency and cost**: median and P95 generation time, and estimated GPU cost per 1,000 correct answers.
 
 Results come with 95% confidence intervals from a bootstrap over databases.
@@ -119,13 +119,23 @@ Both checkpoints (`checkpoint-244` at the end of epoch 1 and `checkpoint-488` at
 
 These are single runs on the validation split, which was also used to pick the checkpoint, with no confidence intervals yet. The comparison table is in `results/metrics/lora_validation_comparison.csv`. The robustness to schema changes and the final evaluation on the development split come next.
 
+## Robustness preparation
+
+The checkpoint is now fixed, and the schemas for the final evaluation are prepared in `notebooks/12_robustness_preparation.ipynb`: 11 variants of each of the 20 development databases (clean, three distractor levels with three seeds each, and renamed tables). This gives 11,374 predictions per model. No model has been run on them yet.
+
+| | Clean | +3 tables | +5 tables | +10 tables | Renamed |
+|---|---|---|---|---|---|
+| Mean input tokens | 267 | 356 | 425 | 572 | 264 |
+
+The longest prompt has 1,061 tokens, well within the limit of 3,840. The lengths are in `results/metrics/robustness_prompt_lengths.csv`.
+
 ## Repository layout
 
 ```
-data/          raw Spider data (not in Git) and data/splits/ with the train and validation database IDs
-notebooks/     01_exploration, 02_data_preparation, 03_prompt_construction, 04_schema_perturbations, 05_sql_evaluation, 06_baseline_inference, 07_baseline_evaluation, 08_finetuning_preparation, 09_lora_finetuning, 10_lora_inference, 11_lora_evaluation
+data/          raw Spider data and prepared robustness inputs (not in Git), and data/splits/ with the train and validation database IDs
+notebooks/     01_exploration, 02_data_preparation, 03_prompt_construction, 04_schema_perturbations, 05_sql_evaluation, 06_baseline_inference, 07_baseline_evaluation, 08_finetuning_preparation, 09_lora_finetuning, 10_lora_inference, 11_lora_evaluation, 12_robustness_preparation
 src/           dataset, prompts, perturbations, evaluation, inference, training
-results/       metrics, figures and the baseline predictions (results/predictions)
+results/       metrics, figures and the predictions (results/predictions)
 checkpoints/   LoRA adapters (not in Git)
 docs/          proposal, architecture, lab notebook
 ```
@@ -154,6 +164,7 @@ Download Spider 1.0 and place it in `data/raw/spider/` (it should contain `train
 - [x] Baseline inference and evaluation of Ministral 3B and 8B (`notebooks/06_baseline_inference.ipynb`, `notebooks/07_baseline_evaluation.ipynb`)
 - [x] LoRA training of Ministral 3B (`notebooks/08_finetuning_preparation.ipynb`, `notebooks/09_lora_finetuning.ipynb`)
 - [x] Inference and evaluation of Ministral 3B LoRA on the validation split (`notebooks/10_lora_inference.ipynb`, `notebooks/11_lora_evaluation.ipynb`)
+- [x] Preparation of the robustness experiments (`notebooks/12_robustness_preparation.ipynb`)
 - [ ] Final evaluation, analysis and report
 
 ## Author
