@@ -70,6 +70,9 @@ def rename_tables(schema: dict) -> tuple[dict, dict]:
     mapping = {}
 
     for t, table in enumerate(schema["table_names_original"]):
+        # SQLite's own tables (sqlite_sequence) can't be renamed
+        if table.lower().startswith("sqlite_"):
+            continue
         new_name = f"t{t + 1}"
         new["table_names_original"][t] = new_name
         new["table_names"][t] = new_name
