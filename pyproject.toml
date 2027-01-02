@@ -3,6 +3,8 @@ name = "schema-shift"
 version = "0.1.0"
 description = "Fine-tuning small language models for text-to-SQL: accuracy, robustness to schema changes and inference cost"
 readme = "README.md"
+license = "MIT"
+license-files = ["LICENSE"]
 authors = [
     { name = "Hissein Doudou" }
 ]
