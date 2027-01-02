@@ -1,0 +1,122 @@
+{
+ "battle_death": {
+  "t1": "battle",
+  "t2": "ship",
+  "t3": "death"
+ },
+ "car_1": {
+  "t1": "continents",
+  "t2": "countries",
+  "t3": "car_makers",
+  "t4": "model_list",
+  "t5": "car_names",
+  "t6": "cars_data"
+ },
+ "concert_singer": {
+  "t1": "stadium",
+  "t2": "singer",
+  "t3": "concert",
+  "t4": "singer_in_concert"
+ },
+ "course_teach": {
+  "t1": "course",
+  "t2": "teacher",
+  "t3": "course_arrange"
+ },
+ "cre_Doc_Template_Mgt": {
+  "t1": "Ref_Template_Types",
+  "t2": "Templates",
+  "t3": "Documents",
+  "t4": "Paragraphs"
+ },
+ "dog_kennels": {
+  "t1": "Breeds",
+  "t2": "Charges",
+  "t3": "Sizes",
+  "t4": "Treatment_Types",
+  "t5": "Owners",
+  "t6": "Dogs",
+  "t7": "Professionals",
+  "t8": "Treatments"
+ },
+ "employee_hire_evaluation": {
+  "t1": "employee",
+  "t2": "shop",
+  "t3": "hiring",
+  "t4": "evaluation"
+ },
+ "flight_2": {
+  "t1": "airlines",
+  "t2": "airports",
+  "t3": "flights"
+ },
+ "museum_visit": {
+  "t1": "museum",
+  "t2": "visitor",
+  "t3": "visit"
+ },
+ "network_1": {
+  "t1": "Highschooler",
+  "t2": "Friend",
+  "t3": "Likes"
+ },
+ "orchestra": {
+  "t1": "conductor",
+  "t2": "orchestra",
+  "t3": "performance",
+  "t4": "show"
+ },
+ "pets_1": {
+  "t1": "Student",
+  "t2": "Has_Pet",
+  "t3": "Pets"
+ },
+ "poker_player": {
+  "t1": "poker_player",
+  "t2": "people"
+ },
+ "real_estate_properties": {
+  "t1": "Ref_Feature_Types",
+  "t2": "Ref_Property_Types",
+  "t3": "Other_Available_Features",
+  "t4": "Properties",
+  "t5": "Other_Property_Features"
+ },
+ "singer": {
+  "t1": "singer",
+  "t2": "song"
+ },
+ "student_transcripts_tracking": {
+  "t1": "Addresses",
+  "t2": "Courses",
+  "t3": "Departments",
+  "t4": "Degree_Programs",
+  "t5": "Sections",
+  "t6": "Semesters",
+  "t7": "Students",
+  "t8": "Student_Enrolment",
+  "t9": "Student_Enrolment_Courses",
+  "t10": "Transcripts",
+  "t11": "Transcript_Contents"
+ },
+ "tvshow": {
+  "t1": "TV_Channel",
+  "t2": "TV_series",
+  "t3": "Cartoon"
+ },
+ "voter_1": {
+  "t1": "AREA_CODE_STATE",
+  "t2": "CONTESTANTS",
+  "t3": "VOTES"
+ },
+ "world_1": {
+  "t1": "city",
+  "t3": "country",
+  "t4": "countrylanguage"
+ },
+ "wta_1": {
+  "t1": "players",
+  "t2": "matches",
+  "t3": "rankings"
+ }
+}
