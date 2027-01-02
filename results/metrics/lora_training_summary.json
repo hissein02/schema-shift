@@ -1,0 +1,41 @@
+{
+ "settings": {
+  "base model": "mistralai/Ministral-3-3B-Instruct-2512-BF16",
+  "revision": "ef287ce8b4b5f858eaf679e9d6402265beb8624f",
+  "lora r": 16,
+  "lora alpha": 32,
+  "lora dropout": 0.05,
+  "lora target modules": ".*language_model\\.layers\\.\\d+\\.(self_attn\\.(q|k|v|o)_proj|mlp\\.(gate|up|down)_proj)",
+  "epochs": 2,
+  "learning rate": 0.0001,
+  "micro-batch size": 4,
+  "evaluation batch size": 2,
+  "gradient accumulation steps": 8,
+  "optimiser": "adamw_torch",
+  "weight decay": 0.01,
+  "scheduler": "cosine",
+  "warm-up ratio": 0.05,
+  "max gradient norm": 1.0,
+  "precision": "bf16",
+  "gradient checkpointing": false,
+  "seed": 42,
+  "training examples": 7796,
+  "training databases": 131,
+  "validation examples": 863,
+  "validation databases": 15
+ },
+ "effective batch size": 32,
+ "gpu": "NVIDIA H100 80GB HBM3",
+ "pytorch": "2.16.0+cu132",
+ "transformers": "5.27.1",
+ "peft": "0.22.0",
+ "optimiser updates": 488,
+ "last logged training loss": 0.037327221035957335,
+ "Trainer aggregate training loss": 0.11828190717296522,
+ "validation loss by epoch": [
+  0.2788105309009552,
+  0.3208809494972229
+ ],
+ "resumed from": null,
+ "training duration of the last session (s)": 887.2194
+}
