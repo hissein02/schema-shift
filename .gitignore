@@ -1,4 +1,4 @@
-# Python-generated files
+# Python
 __pycache__/
 *.py[oc]
 build/
@@ -6,27 +6,34 @@ dist/
 wheels/
 *.egg-info/
 
-# Virtual environments
+# Virtual environments and secrets
 .venv/
 .env
+.env.*
+*.pem
+*.key
 
 # Project guidelines (PDFs)
 Guidelines/
 
-# Dataset (data/splits/ is tracked)
+# Spider data, downloaded separately (data/splits/ is tracked)
 data/raw/
+*.sqlite
 
-data/processed/
+# Processed data: only the robustness inputs are tracked
+data/processed/*
+!data/processed/robustness/
 
-# Model weights and checkpoints
+# Model weights and checkpoints (published separately)
 checkpoints/
 *.safetensors
 *.pt
 *.pth
 *.ckpt
 
-# Training logs and cache
+# Logs and caches
 logs/
+*.log
 runs/
 .cache/
 
@@ -36,6 +43,7 @@ runs/
 .pytest_cache/
 .ruff_cache/
 .vscode/
+.idea/
 
 # macOS
 .DS_Store
