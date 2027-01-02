@@ -56,7 +56,7 @@ The first two come from Spider's training files and the third is the official de
 I compared three models:
 
 - [Ministral 3B Instruct](https://huggingface.co/mistralai/Ministral-3-3B-Instruct-2512-BF16), pretrained
-- Ministral 3B LoRA, the same model after my fine-tuning
+- [Ministral 3B LoRA](https://huggingface.co/hissein02/Ministral-3B-Text2SQL-LoRA), the same model after my fine-tuning
 - [Ministral 8B Instruct](https://huggingface.co/mistralai/Ministral-3-8B-Instruct-2512-BF16), pretrained
 
 All three receive the same prompt. It contains the full schema (one table per line with column types and primary keys, then the foreign keys) followed by the question, and asks for SQL only.
@@ -102,6 +102,8 @@ The loss is computed only on the SQL answer, not on the instructions, schema or 
 ![Training and validation loss of Ministral 3B LoRA over two epochs, next to its validation execution accuracy, starting from the pretrained model at epoch 0](results/figures/lora_training_curves.svg)
 
 The validation loss went up in the second epoch while the accuracy improved. The loss compares tokens with one reference query, whereas accuracy accepts any query that returns the right result. I selected the epoch 2 checkpoint (`checkpoint-488`) on validation execution accuracy. This does not rule out some overfitting.
+
+The selected adapter is [available on Hugging Face](https://huggingface.co/hissein02/Ministral-3B-Text2SQL-LoRA), with an example of how to load it.
 
 More detail is in the [training](notebooks/09_lora_finetuning.ipynb) and [checkpoint evaluation](notebooks/11_lora_evaluation.ipynb) notebooks.
 
@@ -282,7 +284,13 @@ Then open the notebooks and select the project's `.venv` as the kernel, for exam
 - Notebook 06 runs the baselines, notebook 09 trains the adapter and notebook 10 runs the two checkpoints.
 - `scripts/run_robustness.py` runs the final experiments, using the inputs from notebook 12.
 
-I trained on an H100 and ran inference on an A40. Notebook 10 and the script refuse other GPUs, to keep latencies comparable. The adapter is not in this repository, and the saved experiments are tied to mine by its file hash, so a newly trained one will not be accepted in its place.
+I trained on an H100 and ran inference on an A40. Notebook 10 and the script refuse other GPUs, to keep latencies comparable. The adapter is not in this repository, but you can download it from [Hugging Face](https://huggingface.co/hissein02/Ministral-3B-Text2SQL-LoRA) into the folder the robustness script expects:
+
+```bash
+uv run hf download hissein02/Ministral-3B-Text2SQL-LoRA adapter_model.safetensors adapter_config.json --local-dir checkpoints/ministral_3b_lora/checkpoint-488
+```
+
+The saved experiments are tied to this adapter by its file hash, so a newly trained one will not be accepted in its place.
 
 To regenerate the charts from the saved CSV files:
 
@@ -295,6 +303,7 @@ uv run python scripts/generate_figures.py
 - Yu et al. (2018), [Spider: A Large-Scale Human-Labeled Dataset for Complex and Cross-Domain Semantic Parsing and Text-to-SQL Task](https://aclanthology.org/D18-1425/), and the [Spider website](https://yale-lily.github.io/spider)
 - Hu et al. (2021), [LoRA: Low-Rank Adaptation of Large Language Models](https://arxiv.org/abs/2106.09685)
 - Model cards: [Ministral 3B](https://huggingface.co/mistralai/Ministral-3-3B-Instruct-2512-BF16) and [Ministral 8B](https://huggingface.co/mistralai/Ministral-3-8B-Instruct-2512-BF16)
+- My adapter: [Ministral-3B-Text2SQL-LoRA](https://huggingface.co/hissein02/Ministral-3B-Text2SQL-LoRA)
 - Hugging Face [Transformers](https://huggingface.co/docs/transformers) and [PEFT](https://huggingface.co/docs/peft)
 
 My own code is under the [MIT licence](LICENSE). Material derived from Spider stays under CC BY-SA 4.0, as explained in the [data licence](DATA_LICENSE.md).
