@@ -1,0 +1,22 @@
+{
+ "model": "mistralai/Ministral-3-8B-Instruct-2512-BF16",
+ "revision": "fb3313d27dd71163eb24636a1845883489b542f2",
+ "model_label": "Ministral 8B",
+ "condition": "distractors_10_seed456",
+ "distractor_tables": 10,
+ "distractor_seed": 456,
+ "gpu": "NVIDIA A40",
+ "precision": "bfloat16",
+ "decoding": "greedy",
+ "do_sample": false,
+ "batch_size": 1,
+ "max_new_tokens": 256,
+ "context_budget": 4096,
+ "warmup_requests": 5,
+ "pytorch": "2.16.0+cu132",
+ "cuda": "13.2",
+ "transformers": "5.27.1",
+ "peft": "0.22.0",
+ "input_examples_sha256": "27730de8448b4f8da2a92d5cfc2cc645f33534fbcd93298d9b9ef852ec18b8c8",
+ "input_schemas_sha256": "dacb9492bc19d440376cb83214b0d83d39e447e25c23f5f77aa4c1aeeb50c710"
+}
