@@ -1,0 +1,661 @@
+model,db_id,condition,variant,questions,correct,EX (%)
+Ministral 3B,battle_death,+10 tables,distractors_10_seed123,16,7,43.75
+Ministral 3B,battle_death,+10 tables,distractors_10_seed42,16,8,50.0
+Ministral 3B,battle_death,+10 tables,distractors_10_seed456,16,8,50.0
+Ministral 3B,battle_death,+3 tables,distractors_3_seed123,16,9,56.25
+Ministral 3B,battle_death,+3 tables,distractors_3_seed42,16,8,50.0
+Ministral 3B,battle_death,+3 tables,distractors_3_seed456,16,9,56.25
+Ministral 3B,battle_death,+5 tables,distractors_5_seed123,16,9,56.25
+Ministral 3B,battle_death,+5 tables,distractors_5_seed42,16,9,56.25
+Ministral 3B,battle_death,+5 tables,distractors_5_seed456,16,9,56.25
+Ministral 3B,battle_death,Clean,clean,16,10,62.5
+Ministral 3B,battle_death,Renamed tables,renamed_tables,16,9,56.25
+Ministral 3B,car_1,+10 tables,distractors_10_seed123,92,35,38.04347826086957
+Ministral 3B,car_1,+10 tables,distractors_10_seed42,92,31,33.69565217391305
+Ministral 3B,car_1,+10 tables,distractors_10_seed456,92,34,36.95652173913043
+Ministral 3B,car_1,+3 tables,distractors_3_seed123,92,33,35.869565217391305
+Ministral 3B,car_1,+3 tables,distractors_3_seed42,92,35,38.04347826086957
+Ministral 3B,car_1,+3 tables,distractors_3_seed456,92,32,34.78260869565217
+Ministral 3B,car_1,+5 tables,distractors_5_seed123,92,39,42.391304347826086
+Ministral 3B,car_1,+5 tables,distractors_5_seed42,92,34,36.95652173913043
+Ministral 3B,car_1,+5 tables,distractors_5_seed456,92,32,34.78260869565217
+Ministral 3B,car_1,Clean,clean,92,32,34.78260869565217
+Ministral 3B,car_1,Renamed tables,renamed_tables,92,37,40.21739130434783
+Ministral 3B,concert_singer,+10 tables,distractors_10_seed123,45,30,66.66666666666666
+Ministral 3B,concert_singer,+10 tables,distractors_10_seed42,45,28,62.22222222222222
+Ministral 3B,concert_singer,+10 tables,distractors_10_seed456,45,31,68.88888888888889
+Ministral 3B,concert_singer,+3 tables,distractors_3_seed123,45,28,62.22222222222222
+Ministral 3B,concert_singer,+3 tables,distractors_3_seed42,45,29,64.44444444444444
+Ministral 3B,concert_singer,+3 tables,distractors_3_seed456,45,29,64.44444444444444
+Ministral 3B,concert_singer,+5 tables,distractors_5_seed123,45,30,66.66666666666666
+Ministral 3B,concert_singer,+5 tables,distractors_5_seed42,45,31,68.88888888888889
+Ministral 3B,concert_singer,+5 tables,distractors_5_seed456,45,33,73.33333333333333
+Ministral 3B,concert_singer,Clean,clean,45,27,60.0
+Ministral 3B,concert_singer,Renamed tables,renamed_tables,45,23,51.11111111111111
+Ministral 3B,course_teach,+10 tables,distractors_10_seed123,30,20,66.66666666666666
+Ministral 3B,course_teach,+10 tables,distractors_10_seed42,30,19,63.33333333333333
+Ministral 3B,course_teach,+10 tables,distractors_10_seed456,30,20,66.66666666666666
+Ministral 3B,course_teach,+3 tables,distractors_3_seed123,30,20,66.66666666666666
+Ministral 3B,course_teach,+3 tables,distractors_3_seed42,30,19,63.33333333333333
+Ministral 3B,course_teach,+3 tables,distractors_3_seed456,30,21,70.0
+Ministral 3B,course_teach,+5 tables,distractors_5_seed123,30,20,66.66666666666666
+Ministral 3B,course_teach,+5 tables,distractors_5_seed42,30,19,63.33333333333333
+Ministral 3B,course_teach,+5 tables,distractors_5_seed456,30,21,70.0
+Ministral 3B,course_teach,Clean,clean,30,18,60.0
+Ministral 3B,course_teach,Renamed tables,renamed_tables,30,19,63.33333333333333
+Ministral 3B,cre_Doc_Template_Mgt,+10 tables,distractors_10_seed123,84,63,75.0
+Ministral 3B,cre_Doc_Template_Mgt,+10 tables,distractors_10_seed42,84,61,72.61904761904762
+Ministral 3B,cre_Doc_Template_Mgt,+10 tables,distractors_10_seed456,84,61,72.61904761904762
+Ministral 3B,cre_Doc_Template_Mgt,+3 tables,distractors_3_seed123,84,59,70.23809523809523
+Ministral 3B,cre_Doc_Template_Mgt,+3 tables,distractors_3_seed42,84,61,72.61904761904762
+Ministral 3B,cre_Doc_Template_Mgt,+3 tables,distractors_3_seed456,84,62,73.80952380952381
+Ministral 3B,cre_Doc_Template_Mgt,+5 tables,distractors_5_seed123,84,63,75.0
+Ministral 3B,cre_Doc_Template_Mgt,+5 tables,distractors_5_seed42,84,64,76.19047619047619
+Ministral 3B,cre_Doc_Template_Mgt,+5 tables,distractors_5_seed456,84,62,73.80952380952381
+Ministral 3B,cre_Doc_Template_Mgt,Clean,clean,84,63,75.0
+Ministral 3B,cre_Doc_Template_Mgt,Renamed tables,renamed_tables,84,66,78.57142857142857
+Ministral 3B,dog_kennels,+10 tables,distractors_10_seed123,82,43,52.4390243902439
+Ministral 3B,dog_kennels,+10 tables,distractors_10_seed42,82,44,53.65853658536586
+Ministral 3B,dog_kennels,+10 tables,distractors_10_seed456,82,45,54.87804878048781
+Ministral 3B,dog_kennels,+3 tables,distractors_3_seed123,82,45,54.87804878048781
+Ministral 3B,dog_kennels,+3 tables,distractors_3_seed42,82,42,51.21951219512195
+Ministral 3B,dog_kennels,+3 tables,distractors_3_seed456,82,44,53.65853658536586
+Ministral 3B,dog_kennels,+5 tables,distractors_5_seed123,82,43,52.4390243902439
+Ministral 3B,dog_kennels,+5 tables,distractors_5_seed42,82,41,50.0
+Ministral 3B,dog_kennels,+5 tables,distractors_5_seed456,82,43,52.4390243902439
+Ministral 3B,dog_kennels,Clean,clean,82,45,54.87804878048781
+Ministral 3B,dog_kennels,Renamed tables,renamed_tables,82,45,54.87804878048781
+Ministral 3B,employee_hire_evaluation,+10 tables,distractors_10_seed123,38,28,73.68421052631578
+Ministral 3B,employee_hire_evaluation,+10 tables,distractors_10_seed42,38,28,73.68421052631578
+Ministral 3B,employee_hire_evaluation,+10 tables,distractors_10_seed456,38,24,63.1578947368421
+Ministral 3B,employee_hire_evaluation,+3 tables,distractors_3_seed123,38,27,71.05263157894737
+Ministral 3B,employee_hire_evaluation,+3 tables,distractors_3_seed42,38,26,68.42105263157895
+Ministral 3B,employee_hire_evaluation,+3 tables,distractors_3_seed456,38,24,63.1578947368421
+Ministral 3B,employee_hire_evaluation,+5 tables,distractors_5_seed123,38,27,71.05263157894737
+Ministral 3B,employee_hire_evaluation,+5 tables,distractors_5_seed42,38,26,68.42105263157895
+Ministral 3B,employee_hire_evaluation,+5 tables,distractors_5_seed456,38,26,68.42105263157895
+Ministral 3B,employee_hire_evaluation,Clean,clean,38,26,68.42105263157895
+Ministral 3B,employee_hire_evaluation,Renamed tables,renamed_tables,38,23,60.526315789473685
+Ministral 3B,flight_2,+10 tables,distractors_10_seed123,80,64,80.0
+Ministral 3B,flight_2,+10 tables,distractors_10_seed42,80,62,77.5
+Ministral 3B,flight_2,+10 tables,distractors_10_seed456,80,62,77.5
+Ministral 3B,flight_2,+3 tables,distractors_3_seed123,80,67,83.75
+Ministral 3B,flight_2,+3 tables,distractors_3_seed42,80,62,77.5
+Ministral 3B,flight_2,+3 tables,distractors_3_seed456,80,69,86.25
+Ministral 3B,flight_2,+5 tables,distractors_5_seed123,80,65,81.25
+Ministral 3B,flight_2,+5 tables,distractors_5_seed42,80,67,83.75
+Ministral 3B,flight_2,+5 tables,distractors_5_seed456,80,65,81.25
+Ministral 3B,flight_2,Clean,clean,80,67,83.75
+Ministral 3B,flight_2,Renamed tables,renamed_tables,80,65,81.25
+Ministral 3B,museum_visit,+10 tables,distractors_10_seed123,18,11,61.111111111111114
+Ministral 3B,museum_visit,+10 tables,distractors_10_seed42,18,11,61.111111111111114
+Ministral 3B,museum_visit,+10 tables,distractors_10_seed456,18,12,66.66666666666666
+Ministral 3B,museum_visit,+3 tables,distractors_3_seed123,18,12,66.66666666666666
+Ministral 3B,museum_visit,+3 tables,distractors_3_seed42,18,13,72.22222222222221
+Ministral 3B,museum_visit,+3 tables,distractors_3_seed456,18,13,72.22222222222221
+Ministral 3B,museum_visit,+5 tables,distractors_5_seed123,18,10,55.55555555555556
+Ministral 3B,museum_visit,+5 tables,distractors_5_seed42,18,12,66.66666666666666
+Ministral 3B,museum_visit,+5 tables,distractors_5_seed456,18,14,77.77777777777779
+Ministral 3B,museum_visit,Clean,clean,18,12,66.66666666666666
+Ministral 3B,museum_visit,Renamed tables,renamed_tables,18,13,72.22222222222221
+Ministral 3B,network_1,+10 tables,distractors_10_seed123,56,31,55.35714285714286
+Ministral 3B,network_1,+10 tables,distractors_10_seed42,56,37,66.07142857142857
+Ministral 3B,network_1,+10 tables,distractors_10_seed456,56,35,62.5
+Ministral 3B,network_1,+3 tables,distractors_3_seed123,56,35,62.5
+Ministral 3B,network_1,+3 tables,distractors_3_seed42,56,34,60.71428571428571
+Ministral 3B,network_1,+3 tables,distractors_3_seed456,56,33,58.92857142857143
+Ministral 3B,network_1,+5 tables,distractors_5_seed123,56,34,60.71428571428571
+Ministral 3B,network_1,+5 tables,distractors_5_seed42,56,38,67.85714285714286
+Ministral 3B,network_1,+5 tables,distractors_5_seed456,56,35,62.5
+Ministral 3B,network_1,Clean,clean,56,35,62.5
+Ministral 3B,network_1,Renamed tables,renamed_tables,56,30,53.57142857142857
+Ministral 3B,orchestra,+10 tables,distractors_10_seed123,40,25,62.5
+Ministral 3B,orchestra,+10 tables,distractors_10_seed42,40,23,57.49999999999999
+Ministral 3B,orchestra,+10 tables,distractors_10_seed456,40,24,60.0
+Ministral 3B,orchestra,+3 tables,distractors_3_seed123,40,24,60.0
+Ministral 3B,orchestra,+3 tables,distractors_3_seed42,40,23,57.49999999999999
+Ministral 3B,orchestra,+3 tables,distractors_3_seed456,40,26,65.0
+Ministral 3B,orchestra,+5 tables,distractors_5_seed123,40,25,62.5
+Ministral 3B,orchestra,+5 tables,distractors_5_seed42,40,25,62.5
+Ministral 3B,orchestra,+5 tables,distractors_5_seed456,40,24,60.0
+Ministral 3B,orchestra,Clean,clean,40,25,62.5
+Ministral 3B,orchestra,Renamed tables,renamed_tables,40,24,60.0
+Ministral 3B,pets_1,+10 tables,distractors_10_seed123,42,26,61.904761904761905
+Ministral 3B,pets_1,+10 tables,distractors_10_seed42,42,26,61.904761904761905
+Ministral 3B,pets_1,+10 tables,distractors_10_seed456,42,28,66.66666666666666
+Ministral 3B,pets_1,+3 tables,distractors_3_seed123,42,28,66.66666666666666
+Ministral 3B,pets_1,+3 tables,distractors_3_seed42,42,30,71.42857142857143
+Ministral 3B,pets_1,+3 tables,distractors_3_seed456,42,28,66.66666666666666
+Ministral 3B,pets_1,+5 tables,distractors_5_seed123,42,31,73.80952380952381
+Ministral 3B,pets_1,+5 tables,distractors_5_seed42,42,27,64.28571428571429
+Ministral 3B,pets_1,+5 tables,distractors_5_seed456,42,25,59.523809523809526
+Ministral 3B,pets_1,Clean,clean,42,35,83.33333333333334
+Ministral 3B,pets_1,Renamed tables,renamed_tables,42,29,69.04761904761905
+Ministral 3B,poker_player,+10 tables,distractors_10_seed123,40,25,62.5
+Ministral 3B,poker_player,+10 tables,distractors_10_seed42,40,23,57.49999999999999
+Ministral 3B,poker_player,+10 tables,distractors_10_seed456,40,28,70.0
+Ministral 3B,poker_player,+3 tables,distractors_3_seed123,40,24,60.0
+Ministral 3B,poker_player,+3 tables,distractors_3_seed42,40,26,65.0
+Ministral 3B,poker_player,+3 tables,distractors_3_seed456,40,26,65.0
+Ministral 3B,poker_player,+5 tables,distractors_5_seed123,40,26,65.0
+Ministral 3B,poker_player,+5 tables,distractors_5_seed42,40,26,65.0
+Ministral 3B,poker_player,+5 tables,distractors_5_seed456,40,26,65.0
+Ministral 3B,poker_player,Clean,clean,40,23,57.49999999999999
+Ministral 3B,poker_player,Renamed tables,renamed_tables,40,31,77.5
+Ministral 3B,real_estate_properties,+10 tables,distractors_10_seed123,4,2,50.0
+Ministral 3B,real_estate_properties,+10 tables,distractors_10_seed42,4,2,50.0
+Ministral 3B,real_estate_properties,+10 tables,distractors_10_seed456,4,2,50.0
+Ministral 3B,real_estate_properties,+3 tables,distractors_3_seed123,4,2,50.0
+Ministral 3B,real_estate_properties,+3 tables,distractors_3_seed42,4,2,50.0
+Ministral 3B,real_estate_properties,+3 tables,distractors_3_seed456,4,2,50.0
+Ministral 3B,real_estate_properties,+5 tables,distractors_5_seed123,4,2,50.0
+Ministral 3B,real_estate_properties,+5 tables,distractors_5_seed42,4,2,50.0
+Ministral 3B,real_estate_properties,+5 tables,distractors_5_seed456,4,2,50.0
+Ministral 3B,real_estate_properties,Clean,clean,4,2,50.0
+Ministral 3B,real_estate_properties,Renamed tables,renamed_tables,4,0,0.0
+Ministral 3B,singer,+10 tables,distractors_10_seed123,30,21,70.0
+Ministral 3B,singer,+10 tables,distractors_10_seed42,30,22,73.33333333333333
+Ministral 3B,singer,+10 tables,distractors_10_seed456,30,24,80.0
+Ministral 3B,singer,+3 tables,distractors_3_seed123,30,20,66.66666666666666
+Ministral 3B,singer,+3 tables,distractors_3_seed42,30,21,70.0
+Ministral 3B,singer,+3 tables,distractors_3_seed456,30,22,73.33333333333333
+Ministral 3B,singer,+5 tables,distractors_5_seed123,30,21,70.0
+Ministral 3B,singer,+5 tables,distractors_5_seed42,30,21,70.0
+Ministral 3B,singer,+5 tables,distractors_5_seed456,30,21,70.0
+Ministral 3B,singer,Clean,clean,30,23,76.66666666666667
+Ministral 3B,singer,Renamed tables,renamed_tables,30,25,83.33333333333334
+Ministral 3B,student_transcripts_tracking,+10 tables,distractors_10_seed123,78,39,50.0
+Ministral 3B,student_transcripts_tracking,+10 tables,distractors_10_seed42,78,36,46.15384615384615
+Ministral 3B,student_transcripts_tracking,+10 tables,distractors_10_seed456,78,39,50.0
+Ministral 3B,student_transcripts_tracking,+3 tables,distractors_3_seed123,78,38,48.717948717948715
+Ministral 3B,student_transcripts_tracking,+3 tables,distractors_3_seed42,78,36,46.15384615384615
+Ministral 3B,student_transcripts_tracking,+3 tables,distractors_3_seed456,78,39,50.0
+Ministral 3B,student_transcripts_tracking,+5 tables,distractors_5_seed123,78,38,48.717948717948715
+Ministral 3B,student_transcripts_tracking,+5 tables,distractors_5_seed42,78,36,46.15384615384615
+Ministral 3B,student_transcripts_tracking,+5 tables,distractors_5_seed456,78,36,46.15384615384615
+Ministral 3B,student_transcripts_tracking,Clean,clean,78,37,47.43589743589743
+Ministral 3B,student_transcripts_tracking,Renamed tables,renamed_tables,78,31,39.743589743589745
+Ministral 3B,tvshow,+10 tables,distractors_10_seed123,62,40,64.51612903225806
+Ministral 3B,tvshow,+10 tables,distractors_10_seed42,62,42,67.74193548387096
+Ministral 3B,tvshow,+10 tables,distractors_10_seed456,62,34,54.83870967741935
+Ministral 3B,tvshow,+3 tables,distractors_3_seed123,62,43,69.35483870967742
+Ministral 3B,tvshow,+3 tables,distractors_3_seed42,62,42,67.74193548387096
+Ministral 3B,tvshow,+3 tables,distractors_3_seed456,62,40,64.51612903225806
+Ministral 3B,tvshow,+5 tables,distractors_5_seed123,62,39,62.903225806451616
+Ministral 3B,tvshow,+5 tables,distractors_5_seed42,62,40,64.51612903225806
+Ministral 3B,tvshow,+5 tables,distractors_5_seed456,62,36,58.06451612903226
+Ministral 3B,tvshow,Clean,clean,62,42,67.74193548387096
+Ministral 3B,tvshow,Renamed tables,renamed_tables,62,27,43.54838709677419
+Ministral 3B,voter_1,+10 tables,distractors_10_seed123,15,10,66.66666666666666
+Ministral 3B,voter_1,+10 tables,distractors_10_seed42,15,9,60.0
+Ministral 3B,voter_1,+10 tables,distractors_10_seed456,15,10,66.66666666666666
+Ministral 3B,voter_1,+3 tables,distractors_3_seed123,15,10,66.66666666666666
+Ministral 3B,voter_1,+3 tables,distractors_3_seed42,15,11,73.33333333333333
+Ministral 3B,voter_1,+3 tables,distractors_3_seed456,15,11,73.33333333333333
+Ministral 3B,voter_1,+5 tables,distractors_5_seed123,15,11,73.33333333333333
+Ministral 3B,voter_1,+5 tables,distractors_5_seed42,15,11,73.33333333333333
+Ministral 3B,voter_1,+5 tables,distractors_5_seed456,15,10,66.66666666666666
+Ministral 3B,voter_1,Clean,clean,15,8,53.333333333333336
+Ministral 3B,voter_1,Renamed tables,renamed_tables,15,9,60.0
+Ministral 3B,world_1,+10 tables,distractors_10_seed123,120,41,34.166666666666664
+Ministral 3B,world_1,+10 tables,distractors_10_seed42,120,42,35.0
+Ministral 3B,world_1,+10 tables,distractors_10_seed456,120,44,36.666666666666664
+Ministral 3B,world_1,+3 tables,distractors_3_seed123,120,44,36.666666666666664
+Ministral 3B,world_1,+3 tables,distractors_3_seed42,120,42,35.0
+Ministral 3B,world_1,+3 tables,distractors_3_seed456,120,44,36.666666666666664
+Ministral 3B,world_1,+5 tables,distractors_5_seed123,120,41,34.166666666666664
+Ministral 3B,world_1,+5 tables,distractors_5_seed42,120,44,36.666666666666664
+Ministral 3B,world_1,+5 tables,distractors_5_seed456,120,40,33.33333333333333
+Ministral 3B,world_1,Clean,clean,120,42,35.0
+Ministral 3B,world_1,Renamed tables,renamed_tables,120,34,28.333333333333332
+Ministral 3B,wta_1,+10 tables,distractors_10_seed123,62,33,53.2258064516129
+Ministral 3B,wta_1,+10 tables,distractors_10_seed42,62,31,50.0
+Ministral 3B,wta_1,+10 tables,distractors_10_seed456,62,31,50.0
+Ministral 3B,wta_1,+3 tables,distractors_3_seed123,62,28,45.16129032258064
+Ministral 3B,wta_1,+3 tables,distractors_3_seed42,62,32,51.61290322580645
+Ministral 3B,wta_1,+3 tables,distractors_3_seed456,62,28,45.16129032258064
+Ministral 3B,wta_1,+5 tables,distractors_5_seed123,62,32,51.61290322580645
+Ministral 3B,wta_1,+5 tables,distractors_5_seed42,62,32,51.61290322580645
+Ministral 3B,wta_1,+5 tables,distractors_5_seed456,62,32,51.61290322580645
+Ministral 3B,wta_1,Clean,clean,62,29,46.774193548387096
+Ministral 3B,wta_1,Renamed tables,renamed_tables,62,31,50.0
+Ministral 3B LoRA,battle_death,+10 tables,distractors_10_seed123,16,11,68.75
+Ministral 3B LoRA,battle_death,+10 tables,distractors_10_seed42,16,11,68.75
+Ministral 3B LoRA,battle_death,+10 tables,distractors_10_seed456,16,11,68.75
+Ministral 3B LoRA,battle_death,+3 tables,distractors_3_seed123,16,9,56.25
+Ministral 3B LoRA,battle_death,+3 tables,distractors_3_seed42,16,10,62.5
+Ministral 3B LoRA,battle_death,+3 tables,distractors_3_seed456,16,10,62.5
+Ministral 3B LoRA,battle_death,+5 tables,distractors_5_seed123,16,10,62.5
+Ministral 3B LoRA,battle_death,+5 tables,distractors_5_seed42,16,11,68.75
+Ministral 3B LoRA,battle_death,+5 tables,distractors_5_seed456,16,10,62.5
+Ministral 3B LoRA,battle_death,Clean,clean,16,11,68.75
+Ministral 3B LoRA,battle_death,Renamed tables,renamed_tables,16,10,62.5
+Ministral 3B LoRA,car_1,+10 tables,distractors_10_seed123,92,42,45.65217391304348
+Ministral 3B LoRA,car_1,+10 tables,distractors_10_seed42,92,46,50.0
+Ministral 3B LoRA,car_1,+10 tables,distractors_10_seed456,92,41,44.565217391304344
+Ministral 3B LoRA,car_1,+3 tables,distractors_3_seed123,92,47,51.08695652173913
+Ministral 3B LoRA,car_1,+3 tables,distractors_3_seed42,92,48,52.17391304347826
+Ministral 3B LoRA,car_1,+3 tables,distractors_3_seed456,92,43,46.73913043478261
+Ministral 3B LoRA,car_1,+5 tables,distractors_5_seed123,92,45,48.91304347826087
+Ministral 3B LoRA,car_1,+5 tables,distractors_5_seed42,92,44,47.82608695652174
+Ministral 3B LoRA,car_1,+5 tables,distractors_5_seed456,92,44,47.82608695652174
+Ministral 3B LoRA,car_1,Clean,clean,92,50,54.347826086956516
+Ministral 3B LoRA,car_1,Renamed tables,renamed_tables,92,45,48.91304347826087
+Ministral 3B LoRA,concert_singer,+10 tables,distractors_10_seed123,45,43,95.55555555555556
+Ministral 3B LoRA,concert_singer,+10 tables,distractors_10_seed42,45,42,93.33333333333333
+Ministral 3B LoRA,concert_singer,+10 tables,distractors_10_seed456,45,43,95.55555555555556
+Ministral 3B LoRA,concert_singer,+3 tables,distractors_3_seed123,45,43,95.55555555555556
+Ministral 3B LoRA,concert_singer,+3 tables,distractors_3_seed42,45,43,95.55555555555556
+Ministral 3B LoRA,concert_singer,+3 tables,distractors_3_seed456,45,44,97.77777777777777
+Ministral 3B LoRA,concert_singer,+5 tables,distractors_5_seed123,45,42,93.33333333333333
+Ministral 3B LoRA,concert_singer,+5 tables,distractors_5_seed42,45,43,95.55555555555556
+Ministral 3B LoRA,concert_singer,+5 tables,distractors_5_seed456,45,43,95.55555555555556
+Ministral 3B LoRA,concert_singer,Clean,clean,45,44,97.77777777777777
+Ministral 3B LoRA,concert_singer,Renamed tables,renamed_tables,45,41,91.11111111111111
+Ministral 3B LoRA,course_teach,+10 tables,distractors_10_seed123,30,25,83.33333333333334
+Ministral 3B LoRA,course_teach,+10 tables,distractors_10_seed42,30,23,76.66666666666667
+Ministral 3B LoRA,course_teach,+10 tables,distractors_10_seed456,30,24,80.0
+Ministral 3B LoRA,course_teach,+3 tables,distractors_3_seed123,30,25,83.33333333333334
+Ministral 3B LoRA,course_teach,+3 tables,distractors_3_seed42,30,26,86.66666666666667
+Ministral 3B LoRA,course_teach,+3 tables,distractors_3_seed456,30,23,76.66666666666667
+Ministral 3B LoRA,course_teach,+5 tables,distractors_5_seed123,30,24,80.0
+Ministral 3B LoRA,course_teach,+5 tables,distractors_5_seed42,30,26,86.66666666666667
+Ministral 3B LoRA,course_teach,+5 tables,distractors_5_seed456,30,23,76.66666666666667
+Ministral 3B LoRA,course_teach,Clean,clean,30,26,86.66666666666667
+Ministral 3B LoRA,course_teach,Renamed tables,renamed_tables,30,24,80.0
+Ministral 3B LoRA,cre_Doc_Template_Mgt,+10 tables,distractors_10_seed123,84,75,89.28571428571429
+Ministral 3B LoRA,cre_Doc_Template_Mgt,+10 tables,distractors_10_seed42,84,73,86.90476190476191
+Ministral 3B LoRA,cre_Doc_Template_Mgt,+10 tables,distractors_10_seed456,84,75,89.28571428571429
+Ministral 3B LoRA,cre_Doc_Template_Mgt,+3 tables,distractors_3_seed123,84,76,90.47619047619048
+Ministral 3B LoRA,cre_Doc_Template_Mgt,+3 tables,distractors_3_seed42,84,75,89.28571428571429
+Ministral 3B LoRA,cre_Doc_Template_Mgt,+3 tables,distractors_3_seed456,84,75,89.28571428571429
+Ministral 3B LoRA,cre_Doc_Template_Mgt,+5 tables,distractors_5_seed123,84,72,85.71428571428571
+Ministral 3B LoRA,cre_Doc_Template_Mgt,+5 tables,distractors_5_seed42,84,74,88.09523809523809
+Ministral 3B LoRA,cre_Doc_Template_Mgt,+5 tables,distractors_5_seed456,84,73,86.90476190476191
+Ministral 3B LoRA,cre_Doc_Template_Mgt,Clean,clean,84,72,85.71428571428571
+Ministral 3B LoRA,cre_Doc_Template_Mgt,Renamed tables,renamed_tables,84,73,86.90476190476191
+Ministral 3B LoRA,dog_kennels,+10 tables,distractors_10_seed123,82,62,75.60975609756098
+Ministral 3B LoRA,dog_kennels,+10 tables,distractors_10_seed42,82,59,71.95121951219512
+Ministral 3B LoRA,dog_kennels,+10 tables,distractors_10_seed456,82,61,74.39024390243902
+Ministral 3B LoRA,dog_kennels,+3 tables,distractors_3_seed123,82,57,69.51219512195121
+Ministral 3B LoRA,dog_kennels,+3 tables,distractors_3_seed42,82,60,73.17073170731707
+Ministral 3B LoRA,dog_kennels,+3 tables,distractors_3_seed456,82,59,71.95121951219512
+Ministral 3B LoRA,dog_kennels,+5 tables,distractors_5_seed123,82,61,74.39024390243902
+Ministral 3B LoRA,dog_kennels,+5 tables,distractors_5_seed42,82,59,71.95121951219512
+Ministral 3B LoRA,dog_kennels,+5 tables,distractors_5_seed456,82,60,73.17073170731707
+Ministral 3B LoRA,dog_kennels,Clean,clean,82,59,71.95121951219512
+Ministral 3B LoRA,dog_kennels,Renamed tables,renamed_tables,82,54,65.85365853658537
+Ministral 3B LoRA,employee_hire_evaluation,+10 tables,distractors_10_seed123,38,37,97.36842105263158
+Ministral 3B LoRA,employee_hire_evaluation,+10 tables,distractors_10_seed42,38,37,97.36842105263158
+Ministral 3B LoRA,employee_hire_evaluation,+10 tables,distractors_10_seed456,38,37,97.36842105263158
+Ministral 3B LoRA,employee_hire_evaluation,+3 tables,distractors_3_seed123,38,37,97.36842105263158
+Ministral 3B LoRA,employee_hire_evaluation,+3 tables,distractors_3_seed42,38,37,97.36842105263158
+Ministral 3B LoRA,employee_hire_evaluation,+3 tables,distractors_3_seed456,38,37,97.36842105263158
+Ministral 3B LoRA,employee_hire_evaluation,+5 tables,distractors_5_seed123,38,37,97.36842105263158
+Ministral 3B LoRA,employee_hire_evaluation,+5 tables,distractors_5_seed42,38,38,100.0
+Ministral 3B LoRA,employee_hire_evaluation,+5 tables,distractors_5_seed456,38,37,97.36842105263158
+Ministral 3B LoRA,employee_hire_evaluation,Clean,clean,38,37,97.36842105263158
+Ministral 3B LoRA,employee_hire_evaluation,Renamed tables,renamed_tables,38,37,97.36842105263158
+Ministral 3B LoRA,flight_2,+10 tables,distractors_10_seed123,80,66,82.5
+Ministral 3B LoRA,flight_2,+10 tables,distractors_10_seed42,80,67,83.75
+Ministral 3B LoRA,flight_2,+10 tables,distractors_10_seed456,80,67,83.75
+Ministral 3B LoRA,flight_2,+3 tables,distractors_3_seed123,80,69,86.25
+Ministral 3B LoRA,flight_2,+3 tables,distractors_3_seed42,80,67,83.75
+Ministral 3B LoRA,flight_2,+3 tables,distractors_3_seed456,80,70,87.5
+Ministral 3B LoRA,flight_2,+5 tables,distractors_5_seed123,80,68,85.0
+Ministral 3B LoRA,flight_2,+5 tables,distractors_5_seed42,80,69,86.25
+Ministral 3B LoRA,flight_2,+5 tables,distractors_5_seed456,80,66,82.5
+Ministral 3B LoRA,flight_2,Clean,clean,80,68,85.0
+Ministral 3B LoRA,flight_2,Renamed tables,renamed_tables,80,58,72.5
+Ministral 3B LoRA,museum_visit,+10 tables,distractors_10_seed123,18,17,94.44444444444444
+Ministral 3B LoRA,museum_visit,+10 tables,distractors_10_seed42,18,16,88.88888888888889
+Ministral 3B LoRA,museum_visit,+10 tables,distractors_10_seed456,18,16,88.88888888888889
+Ministral 3B LoRA,museum_visit,+3 tables,distractors_3_seed123,18,16,88.88888888888889
+Ministral 3B LoRA,museum_visit,+3 tables,distractors_3_seed42,18,15,83.33333333333334
+Ministral 3B LoRA,museum_visit,+3 tables,distractors_3_seed456,18,17,94.44444444444444
+Ministral 3B LoRA,museum_visit,+5 tables,distractors_5_seed123,18,16,88.88888888888889
+Ministral 3B LoRA,museum_visit,+5 tables,distractors_5_seed42,18,16,88.88888888888889
+Ministral 3B LoRA,museum_visit,+5 tables,distractors_5_seed456,18,17,94.44444444444444
+Ministral 3B LoRA,museum_visit,Clean,clean,18,16,88.88888888888889
+Ministral 3B LoRA,museum_visit,Renamed tables,renamed_tables,18,12,66.66666666666666
+Ministral 3B LoRA,network_1,+10 tables,distractors_10_seed123,56,46,82.14285714285714
+Ministral 3B LoRA,network_1,+10 tables,distractors_10_seed42,56,48,85.71428571428571
+Ministral 3B LoRA,network_1,+10 tables,distractors_10_seed456,56,45,80.35714285714286
+Ministral 3B LoRA,network_1,+3 tables,distractors_3_seed123,56,45,80.35714285714286
+Ministral 3B LoRA,network_1,+3 tables,distractors_3_seed42,56,50,89.28571428571429
+Ministral 3B LoRA,network_1,+3 tables,distractors_3_seed456,56,47,83.92857142857143
+Ministral 3B LoRA,network_1,+5 tables,distractors_5_seed123,56,46,82.14285714285714
+Ministral 3B LoRA,network_1,+5 tables,distractors_5_seed42,56,48,85.71428571428571
+Ministral 3B LoRA,network_1,+5 tables,distractors_5_seed456,56,47,83.92857142857143
+Ministral 3B LoRA,network_1,Clean,clean,56,46,82.14285714285714
+Ministral 3B LoRA,network_1,Renamed tables,renamed_tables,56,28,50.0
+Ministral 3B LoRA,orchestra,+10 tables,distractors_10_seed123,40,35,87.5
+Ministral 3B LoRA,orchestra,+10 tables,distractors_10_seed42,40,38,95.0
+Ministral 3B LoRA,orchestra,+10 tables,distractors_10_seed456,40,34,85.0
+Ministral 3B LoRA,orchestra,+3 tables,distractors_3_seed123,40,37,92.5
+Ministral 3B LoRA,orchestra,+3 tables,distractors_3_seed42,40,38,95.0
+Ministral 3B LoRA,orchestra,+3 tables,distractors_3_seed456,40,39,97.5
+Ministral 3B LoRA,orchestra,+5 tables,distractors_5_seed123,40,35,87.5
+Ministral 3B LoRA,orchestra,+5 tables,distractors_5_seed42,40,35,87.5
+Ministral 3B LoRA,orchestra,+5 tables,distractors_5_seed456,40,36,90.0
+Ministral 3B LoRA,orchestra,Clean,clean,40,37,92.5
+Ministral 3B LoRA,orchestra,Renamed tables,renamed_tables,40,35,87.5
+Ministral 3B LoRA,pets_1,+10 tables,distractors_10_seed123,42,31,73.80952380952381
+Ministral 3B LoRA,pets_1,+10 tables,distractors_10_seed42,42,27,64.28571428571429
+Ministral 3B LoRA,pets_1,+10 tables,distractors_10_seed456,42,30,71.42857142857143
+Ministral 3B LoRA,pets_1,+3 tables,distractors_3_seed123,42,29,69.04761904761905
+Ministral 3B LoRA,pets_1,+3 tables,distractors_3_seed42,42,30,71.42857142857143
+Ministral 3B LoRA,pets_1,+3 tables,distractors_3_seed456,42,31,73.80952380952381
+Ministral 3B LoRA,pets_1,+5 tables,distractors_5_seed123,42,28,66.66666666666666
+Ministral 3B LoRA,pets_1,+5 tables,distractors_5_seed42,42,31,73.80952380952381
+Ministral 3B LoRA,pets_1,+5 tables,distractors_5_seed456,42,32,76.19047619047619
+Ministral 3B LoRA,pets_1,Clean,clean,42,32,76.19047619047619
+Ministral 3B LoRA,pets_1,Renamed tables,renamed_tables,42,28,66.66666666666666
+Ministral 3B LoRA,poker_player,+10 tables,distractors_10_seed123,40,39,97.5
+Ministral 3B LoRA,poker_player,+10 tables,distractors_10_seed42,40,40,100.0
+Ministral 3B LoRA,poker_player,+10 tables,distractors_10_seed456,40,39,97.5
+Ministral 3B LoRA,poker_player,+3 tables,distractors_3_seed123,40,39,97.5
+Ministral 3B LoRA,poker_player,+3 tables,distractors_3_seed42,40,39,97.5
+Ministral 3B LoRA,poker_player,+3 tables,distractors_3_seed456,40,39,97.5
+Ministral 3B LoRA,poker_player,+5 tables,distractors_5_seed123,40,39,97.5
+Ministral 3B LoRA,poker_player,+5 tables,distractors_5_seed42,40,40,100.0
+Ministral 3B LoRA,poker_player,+5 tables,distractors_5_seed456,40,39,97.5
+Ministral 3B LoRA,poker_player,Clean,clean,40,39,97.5
+Ministral 3B LoRA,poker_player,Renamed tables,renamed_tables,40,36,90.0
+Ministral 3B LoRA,real_estate_properties,+10 tables,distractors_10_seed123,4,2,50.0
+Ministral 3B LoRA,real_estate_properties,+10 tables,distractors_10_seed42,4,2,50.0
+Ministral 3B LoRA,real_estate_properties,+10 tables,distractors_10_seed456,4,2,50.0
+Ministral 3B LoRA,real_estate_properties,+3 tables,distractors_3_seed123,4,2,50.0
+Ministral 3B LoRA,real_estate_properties,+3 tables,distractors_3_seed42,4,2,50.0
+Ministral 3B LoRA,real_estate_properties,+3 tables,distractors_3_seed456,4,2,50.0
+Ministral 3B LoRA,real_estate_properties,+5 tables,distractors_5_seed123,4,2,50.0
+Ministral 3B LoRA,real_estate_properties,+5 tables,distractors_5_seed42,4,2,50.0
+Ministral 3B LoRA,real_estate_properties,+5 tables,distractors_5_seed456,4,2,50.0
+Ministral 3B LoRA,real_estate_properties,Clean,clean,4,2,50.0
+Ministral 3B LoRA,real_estate_properties,Renamed tables,renamed_tables,4,2,50.0
+Ministral 3B LoRA,singer,+10 tables,distractors_10_seed123,30,28,93.33333333333333
+Ministral 3B LoRA,singer,+10 tables,distractors_10_seed42,30,29,96.66666666666667
+Ministral 3B LoRA,singer,+10 tables,distractors_10_seed456,30,28,93.33333333333333
+Ministral 3B LoRA,singer,+3 tables,distractors_3_seed123,30,29,96.66666666666667
+Ministral 3B LoRA,singer,+3 tables,distractors_3_seed42,30,29,96.66666666666667
+Ministral 3B LoRA,singer,+3 tables,distractors_3_seed456,30,28,93.33333333333333
+Ministral 3B LoRA,singer,+5 tables,distractors_5_seed123,30,28,93.33333333333333
+Ministral 3B LoRA,singer,+5 tables,distractors_5_seed42,30,29,96.66666666666667
+Ministral 3B LoRA,singer,+5 tables,distractors_5_seed456,30,28,93.33333333333333
+Ministral 3B LoRA,singer,Clean,clean,30,29,96.66666666666667
+Ministral 3B LoRA,singer,Renamed tables,renamed_tables,30,28,93.33333333333333
+Ministral 3B LoRA,student_transcripts_tracking,+10 tables,distractors_10_seed123,78,56,71.7948717948718
+Ministral 3B LoRA,student_transcripts_tracking,+10 tables,distractors_10_seed42,78,57,73.07692307692307
+Ministral 3B LoRA,student_transcripts_tracking,+10 tables,distractors_10_seed456,78,56,71.7948717948718
+Ministral 3B LoRA,student_transcripts_tracking,+3 tables,distractors_3_seed123,78,56,71.7948717948718
+Ministral 3B LoRA,student_transcripts_tracking,+3 tables,distractors_3_seed42,78,56,71.7948717948718
+Ministral 3B LoRA,student_transcripts_tracking,+3 tables,distractors_3_seed456,78,55,70.51282051282051
+Ministral 3B LoRA,student_transcripts_tracking,+5 tables,distractors_5_seed123,78,57,73.07692307692307
+Ministral 3B LoRA,student_transcripts_tracking,+5 tables,distractors_5_seed42,78,56,71.7948717948718
+Ministral 3B LoRA,student_transcripts_tracking,+5 tables,distractors_5_seed456,78,56,71.7948717948718
+Ministral 3B LoRA,student_transcripts_tracking,Clean,clean,78,55,70.51282051282051
+Ministral 3B LoRA,student_transcripts_tracking,Renamed tables,renamed_tables,78,56,71.7948717948718
+Ministral 3B LoRA,tvshow,+10 tables,distractors_10_seed123,62,54,87.09677419354838
+Ministral 3B LoRA,tvshow,+10 tables,distractors_10_seed42,62,49,79.03225806451613
+Ministral 3B LoRA,tvshow,+10 tables,distractors_10_seed456,62,51,82.25806451612904
+Ministral 3B LoRA,tvshow,+3 tables,distractors_3_seed123,62,52,83.87096774193549
+Ministral 3B LoRA,tvshow,+3 tables,distractors_3_seed42,62,50,80.64516129032258
+Ministral 3B LoRA,tvshow,+3 tables,distractors_3_seed456,62,50,80.64516129032258
+Ministral 3B LoRA,tvshow,+5 tables,distractors_5_seed123,62,55,88.70967741935483
+Ministral 3B LoRA,tvshow,+5 tables,distractors_5_seed42,62,52,83.87096774193549
+Ministral 3B LoRA,tvshow,+5 tables,distractors_5_seed456,62,52,83.87096774193549
+Ministral 3B LoRA,tvshow,Clean,clean,62,51,82.25806451612904
+Ministral 3B LoRA,tvshow,Renamed tables,renamed_tables,62,35,56.451612903225815
+Ministral 3B LoRA,voter_1,+10 tables,distractors_10_seed123,15,14,93.33333333333333
+Ministral 3B LoRA,voter_1,+10 tables,distractors_10_seed42,15,14,93.33333333333333
+Ministral 3B LoRA,voter_1,+10 tables,distractors_10_seed456,15,14,93.33333333333333
+Ministral 3B LoRA,voter_1,+3 tables,distractors_3_seed123,15,14,93.33333333333333
+Ministral 3B LoRA,voter_1,+3 tables,distractors_3_seed42,15,15,100.0
+Ministral 3B LoRA,voter_1,+3 tables,distractors_3_seed456,15,14,93.33333333333333
+Ministral 3B LoRA,voter_1,+5 tables,distractors_5_seed123,15,14,93.33333333333333
+Ministral 3B LoRA,voter_1,+5 tables,distractors_5_seed42,15,14,93.33333333333333
+Ministral 3B LoRA,voter_1,+5 tables,distractors_5_seed456,15,13,86.66666666666667
+Ministral 3B LoRA,voter_1,Clean,clean,15,13,86.66666666666667
+Ministral 3B LoRA,voter_1,Renamed tables,renamed_tables,15,12,80.0
+Ministral 3B LoRA,world_1,+10 tables,distractors_10_seed123,120,57,47.5
+Ministral 3B LoRA,world_1,+10 tables,distractors_10_seed42,120,59,49.166666666666664
+Ministral 3B LoRA,world_1,+10 tables,distractors_10_seed456,120,59,49.166666666666664
+Ministral 3B LoRA,world_1,+3 tables,distractors_3_seed123,120,56,46.666666666666664
+Ministral 3B LoRA,world_1,+3 tables,distractors_3_seed42,120,61,50.83333333333333
+Ministral 3B LoRA,world_1,+3 tables,distractors_3_seed456,120,58,48.333333333333336
+Ministral 3B LoRA,world_1,+5 tables,distractors_5_seed123,120,59,49.166666666666664
+Ministral 3B LoRA,world_1,+5 tables,distractors_5_seed42,120,61,50.83333333333333
+Ministral 3B LoRA,world_1,+5 tables,distractors_5_seed456,120,57,47.5
+Ministral 3B LoRA,world_1,Clean,clean,120,59,49.166666666666664
+Ministral 3B LoRA,world_1,Renamed tables,renamed_tables,120,58,48.333333333333336
+Ministral 3B LoRA,wta_1,+10 tables,distractors_10_seed123,62,52,83.87096774193549
+Ministral 3B LoRA,wta_1,+10 tables,distractors_10_seed42,62,53,85.48387096774194
+Ministral 3B LoRA,wta_1,+10 tables,distractors_10_seed456,62,52,83.87096774193549
+Ministral 3B LoRA,wta_1,+3 tables,distractors_3_seed123,62,51,82.25806451612904
+Ministral 3B LoRA,wta_1,+3 tables,distractors_3_seed42,62,51,82.25806451612904
+Ministral 3B LoRA,wta_1,+3 tables,distractors_3_seed456,62,51,82.25806451612904
+Ministral 3B LoRA,wta_1,+5 tables,distractors_5_seed123,62,52,83.87096774193549
+Ministral 3B LoRA,wta_1,+5 tables,distractors_5_seed42,62,53,85.48387096774194
+Ministral 3B LoRA,wta_1,+5 tables,distractors_5_seed456,62,52,83.87096774193549
+Ministral 3B LoRA,wta_1,Clean,clean,62,51,82.25806451612904
+Ministral 3B LoRA,wta_1,Renamed tables,renamed_tables,62,53,85.48387096774194
+Ministral 8B,battle_death,+10 tables,distractors_10_seed123,16,11,68.75
+Ministral 8B,battle_death,+10 tables,distractors_10_seed42,16,12,75.0
+Ministral 8B,battle_death,+10 tables,distractors_10_seed456,16,13,81.25
+Ministral 8B,battle_death,+3 tables,distractors_3_seed123,16,12,75.0
+Ministral 8B,battle_death,+3 tables,distractors_3_seed42,16,12,75.0
+Ministral 8B,battle_death,+3 tables,distractors_3_seed456,16,12,75.0
+Ministral 8B,battle_death,+5 tables,distractors_5_seed123,16,12,75.0
+Ministral 8B,battle_death,+5 tables,distractors_5_seed42,16,13,81.25
+Ministral 8B,battle_death,+5 tables,distractors_5_seed456,16,12,75.0
+Ministral 8B,battle_death,Clean,clean,16,12,75.0
+Ministral 8B,battle_death,Renamed tables,renamed_tables,16,11,68.75
+Ministral 8B,car_1,+10 tables,distractors_10_seed123,92,51,55.434782608695656
+Ministral 8B,car_1,+10 tables,distractors_10_seed42,92,49,53.2608695652174
+Ministral 8B,car_1,+10 tables,distractors_10_seed456,92,44,47.82608695652174
+Ministral 8B,car_1,+3 tables,distractors_3_seed123,92,46,50.0
+Ministral 8B,car_1,+3 tables,distractors_3_seed42,92,50,54.347826086956516
+Ministral 8B,car_1,+3 tables,distractors_3_seed456,92,46,50.0
+Ministral 8B,car_1,+5 tables,distractors_5_seed123,92,47,51.08695652173913
+Ministral 8B,car_1,+5 tables,distractors_5_seed42,92,45,48.91304347826087
+Ministral 8B,car_1,+5 tables,distractors_5_seed456,92,45,48.91304347826087
+Ministral 8B,car_1,Clean,clean,92,45,48.91304347826087
+Ministral 8B,car_1,Renamed tables,renamed_tables,92,49,53.2608695652174
+Ministral 8B,concert_singer,+10 tables,distractors_10_seed123,45,37,82.22222222222221
+Ministral 8B,concert_singer,+10 tables,distractors_10_seed42,45,38,84.44444444444444
+Ministral 8B,concert_singer,+10 tables,distractors_10_seed456,45,38,84.44444444444444
+Ministral 8B,concert_singer,+3 tables,distractors_3_seed123,45,37,82.22222222222221
+Ministral 8B,concert_singer,+3 tables,distractors_3_seed42,45,36,80.0
+Ministral 8B,concert_singer,+3 tables,distractors_3_seed456,45,35,77.77777777777779
+Ministral 8B,concert_singer,+5 tables,distractors_5_seed123,45,38,84.44444444444444
+Ministral 8B,concert_singer,+5 tables,distractors_5_seed42,45,36,80.0
+Ministral 8B,concert_singer,+5 tables,distractors_5_seed456,45,36,80.0
+Ministral 8B,concert_singer,Clean,clean,45,36,80.0
+Ministral 8B,concert_singer,Renamed tables,renamed_tables,45,33,73.33333333333333
+Ministral 8B,course_teach,+10 tables,distractors_10_seed123,30,23,76.66666666666667
+Ministral 8B,course_teach,+10 tables,distractors_10_seed42,30,23,76.66666666666667
+Ministral 8B,course_teach,+10 tables,distractors_10_seed456,30,22,73.33333333333333
+Ministral 8B,course_teach,+3 tables,distractors_3_seed123,30,22,73.33333333333333
+Ministral 8B,course_teach,+3 tables,distractors_3_seed42,30,23,76.66666666666667
+Ministral 8B,course_teach,+3 tables,distractors_3_seed456,30,23,76.66666666666667
+Ministral 8B,course_teach,+5 tables,distractors_5_seed123,30,23,76.66666666666667
+Ministral 8B,course_teach,+5 tables,distractors_5_seed42,30,23,76.66666666666667
+Ministral 8B,course_teach,+5 tables,distractors_5_seed456,30,23,76.66666666666667
+Ministral 8B,course_teach,Clean,clean,30,20,66.66666666666666
+Ministral 8B,course_teach,Renamed tables,renamed_tables,30,20,66.66666666666666
+Ministral 8B,cre_Doc_Template_Mgt,+10 tables,distractors_10_seed123,84,64,76.19047619047619
+Ministral 8B,cre_Doc_Template_Mgt,+10 tables,distractors_10_seed42,84,67,79.76190476190477
+Ministral 8B,cre_Doc_Template_Mgt,+10 tables,distractors_10_seed456,84,69,82.14285714285714
+Ministral 8B,cre_Doc_Template_Mgt,+3 tables,distractors_3_seed123,84,66,78.57142857142857
+Ministral 8B,cre_Doc_Template_Mgt,+3 tables,distractors_3_seed42,84,67,79.76190476190477
+Ministral 8B,cre_Doc_Template_Mgt,+3 tables,distractors_3_seed456,84,65,77.38095238095238
+Ministral 8B,cre_Doc_Template_Mgt,+5 tables,distractors_5_seed123,84,68,80.95238095238095
+Ministral 8B,cre_Doc_Template_Mgt,+5 tables,distractors_5_seed42,84,69,82.14285714285714
+Ministral 8B,cre_Doc_Template_Mgt,+5 tables,distractors_5_seed456,84,66,78.57142857142857
+Ministral 8B,cre_Doc_Template_Mgt,Clean,clean,84,71,84.52380952380952
+Ministral 8B,cre_Doc_Template_Mgt,Renamed tables,renamed_tables,84,69,82.14285714285714
+Ministral 8B,dog_kennels,+10 tables,distractors_10_seed123,82,52,63.41463414634146
+Ministral 8B,dog_kennels,+10 tables,distractors_10_seed42,82,51,62.19512195121951
+Ministral 8B,dog_kennels,+10 tables,distractors_10_seed456,82,49,59.756097560975604
+Ministral 8B,dog_kennels,+3 tables,distractors_3_seed123,82,49,59.756097560975604
+Ministral 8B,dog_kennels,+3 tables,distractors_3_seed42,82,48,58.536585365853654
+Ministral 8B,dog_kennels,+3 tables,distractors_3_seed456,82,51,62.19512195121951
+Ministral 8B,dog_kennels,+5 tables,distractors_5_seed123,82,53,64.63414634146342
+Ministral 8B,dog_kennels,+5 tables,distractors_5_seed42,82,46,56.09756097560976
+Ministral 8B,dog_kennels,+5 tables,distractors_5_seed456,82,49,59.756097560975604
+Ministral 8B,dog_kennels,Clean,clean,82,50,60.97560975609756
+Ministral 8B,dog_kennels,Renamed tables,renamed_tables,82,55,67.07317073170732
+Ministral 8B,employee_hire_evaluation,+10 tables,distractors_10_seed123,38,29,76.31578947368422
+Ministral 8B,employee_hire_evaluation,+10 tables,distractors_10_seed42,38,29,76.31578947368422
+Ministral 8B,employee_hire_evaluation,+10 tables,distractors_10_seed456,38,25,65.78947368421053
+Ministral 8B,employee_hire_evaluation,+3 tables,distractors_3_seed123,38,28,73.68421052631578
+Ministral 8B,employee_hire_evaluation,+3 tables,distractors_3_seed42,38,27,71.05263157894737
+Ministral 8B,employee_hire_evaluation,+3 tables,distractors_3_seed456,38,28,73.68421052631578
+Ministral 8B,employee_hire_evaluation,+5 tables,distractors_5_seed123,38,26,68.42105263157895
+Ministral 8B,employee_hire_evaluation,+5 tables,distractors_5_seed42,38,28,73.68421052631578
+Ministral 8B,employee_hire_evaluation,+5 tables,distractors_5_seed456,38,28,73.68421052631578
+Ministral 8B,employee_hire_evaluation,Clean,clean,38,30,78.94736842105263
+Ministral 8B,employee_hire_evaluation,Renamed tables,renamed_tables,38,32,84.21052631578947
+Ministral 8B,flight_2,+10 tables,distractors_10_seed123,80,67,83.75
+Ministral 8B,flight_2,+10 tables,distractors_10_seed42,80,65,81.25
+Ministral 8B,flight_2,+10 tables,distractors_10_seed456,80,66,82.5
+Ministral 8B,flight_2,+3 tables,distractors_3_seed123,80,65,81.25
+Ministral 8B,flight_2,+3 tables,distractors_3_seed42,80,64,80.0
+Ministral 8B,flight_2,+3 tables,distractors_3_seed456,80,65,81.25
+Ministral 8B,flight_2,+5 tables,distractors_5_seed123,80,65,81.25
+Ministral 8B,flight_2,+5 tables,distractors_5_seed42,80,64,80.0
+Ministral 8B,flight_2,+5 tables,distractors_5_seed456,80,66,82.5
+Ministral 8B,flight_2,Clean,clean,80,70,87.5
+Ministral 8B,flight_2,Renamed tables,renamed_tables,80,68,85.0
+Ministral 8B,museum_visit,+10 tables,distractors_10_seed123,18,16,88.88888888888889
+Ministral 8B,museum_visit,+10 tables,distractors_10_seed42,18,17,94.44444444444444
+Ministral 8B,museum_visit,+10 tables,distractors_10_seed456,18,16,88.88888888888889
+Ministral 8B,museum_visit,+3 tables,distractors_3_seed123,18,15,83.33333333333334
+Ministral 8B,museum_visit,+3 tables,distractors_3_seed42,18,16,88.88888888888889
+Ministral 8B,museum_visit,+3 tables,distractors_3_seed456,18,15,83.33333333333334
+Ministral 8B,museum_visit,+5 tables,distractors_5_seed123,18,16,88.88888888888889
+Ministral 8B,museum_visit,+5 tables,distractors_5_seed42,18,16,88.88888888888889
+Ministral 8B,museum_visit,+5 tables,distractors_5_seed456,18,16,88.88888888888889
+Ministral 8B,museum_visit,Clean,clean,18,17,94.44444444444444
+Ministral 8B,museum_visit,Renamed tables,renamed_tables,18,14,77.77777777777779
+Ministral 8B,network_1,+10 tables,distractors_10_seed123,56,43,76.78571428571429
+Ministral 8B,network_1,+10 tables,distractors_10_seed42,56,43,76.78571428571429
+Ministral 8B,network_1,+10 tables,distractors_10_seed456,56,40,71.42857142857143
+Ministral 8B,network_1,+3 tables,distractors_3_seed123,56,44,78.57142857142857
+Ministral 8B,network_1,+3 tables,distractors_3_seed42,56,42,75.0
+Ministral 8B,network_1,+3 tables,distractors_3_seed456,56,43,76.78571428571429
+Ministral 8B,network_1,+5 tables,distractors_5_seed123,56,42,75.0
+Ministral 8B,network_1,+5 tables,distractors_5_seed42,56,44,78.57142857142857
+Ministral 8B,network_1,+5 tables,distractors_5_seed456,56,41,73.21428571428571
+Ministral 8B,network_1,Clean,clean,56,36,64.28571428571429
+Ministral 8B,network_1,Renamed tables,renamed_tables,56,41,73.21428571428571
+Ministral 8B,orchestra,+10 tables,distractors_10_seed123,40,29,72.5
+Ministral 8B,orchestra,+10 tables,distractors_10_seed42,40,26,65.0
+Ministral 8B,orchestra,+10 tables,distractors_10_seed456,40,27,67.5
+Ministral 8B,orchestra,+3 tables,distractors_3_seed123,40,27,67.5
+Ministral 8B,orchestra,+3 tables,distractors_3_seed42,40,29,72.5
+Ministral 8B,orchestra,+3 tables,distractors_3_seed456,40,29,72.5
+Ministral 8B,orchestra,+5 tables,distractors_5_seed123,40,29,72.5
+Ministral 8B,orchestra,+5 tables,distractors_5_seed42,40,28,70.0
+Ministral 8B,orchestra,+5 tables,distractors_5_seed456,40,28,70.0
+Ministral 8B,orchestra,Clean,clean,40,29,72.5
+Ministral 8B,orchestra,Renamed tables,renamed_tables,40,30,75.0
+Ministral 8B,pets_1,+10 tables,distractors_10_seed123,42,37,88.09523809523809
+Ministral 8B,pets_1,+10 tables,distractors_10_seed42,42,36,85.71428571428571
+Ministral 8B,pets_1,+10 tables,distractors_10_seed456,42,39,92.85714285714286
+Ministral 8B,pets_1,+3 tables,distractors_3_seed123,42,40,95.23809523809523
+Ministral 8B,pets_1,+3 tables,distractors_3_seed42,42,39,92.85714285714286
+Ministral 8B,pets_1,+3 tables,distractors_3_seed456,42,38,90.47619047619048
+Ministral 8B,pets_1,+5 tables,distractors_5_seed123,42,40,95.23809523809523
+Ministral 8B,pets_1,+5 tables,distractors_5_seed42,42,38,90.47619047619048
+Ministral 8B,pets_1,+5 tables,distractors_5_seed456,42,39,92.85714285714286
+Ministral 8B,pets_1,Clean,clean,42,38,90.47619047619048
+Ministral 8B,pets_1,Renamed tables,renamed_tables,42,37,88.09523809523809
+Ministral 8B,poker_player,+10 tables,distractors_10_seed123,40,35,87.5
+Ministral 8B,poker_player,+10 tables,distractors_10_seed42,40,35,87.5
+Ministral 8B,poker_player,+10 tables,distractors_10_seed456,40,34,85.0
+Ministral 8B,poker_player,+3 tables,distractors_3_seed123,40,35,87.5
+Ministral 8B,poker_player,+3 tables,distractors_3_seed42,40,34,85.0
+Ministral 8B,poker_player,+3 tables,distractors_3_seed456,40,38,95.0
+Ministral 8B,poker_player,+5 tables,distractors_5_seed123,40,32,80.0
+Ministral 8B,poker_player,+5 tables,distractors_5_seed42,40,32,80.0
+Ministral 8B,poker_player,+5 tables,distractors_5_seed456,40,37,92.5
+Ministral 8B,poker_player,Clean,clean,40,36,90.0
+Ministral 8B,poker_player,Renamed tables,renamed_tables,40,35,87.5
+Ministral 8B,real_estate_properties,+10 tables,distractors_10_seed123,4,2,50.0
+Ministral 8B,real_estate_properties,+10 tables,distractors_10_seed42,4,2,50.0
+Ministral 8B,real_estate_properties,+10 tables,distractors_10_seed456,4,2,50.0
+Ministral 8B,real_estate_properties,+3 tables,distractors_3_seed123,4,2,50.0
+Ministral 8B,real_estate_properties,+3 tables,distractors_3_seed42,4,2,50.0
+Ministral 8B,real_estate_properties,+3 tables,distractors_3_seed456,4,2,50.0
+Ministral 8B,real_estate_properties,+5 tables,distractors_5_seed123,4,2,50.0
+Ministral 8B,real_estate_properties,+5 tables,distractors_5_seed42,4,2,50.0
+Ministral 8B,real_estate_properties,+5 tables,distractors_5_seed456,4,2,50.0
+Ministral 8B,real_estate_properties,Clean,clean,4,2,50.0
+Ministral 8B,real_estate_properties,Renamed tables,renamed_tables,4,1,25.0
+Ministral 8B,singer,+10 tables,distractors_10_seed123,30,24,80.0
+Ministral 8B,singer,+10 tables,distractors_10_seed42,30,24,80.0
+Ministral 8B,singer,+10 tables,distractors_10_seed456,30,24,80.0
+Ministral 8B,singer,+3 tables,distractors_3_seed123,30,24,80.0
+Ministral 8B,singer,+3 tables,distractors_3_seed42,30,24,80.0
+Ministral 8B,singer,+3 tables,distractors_3_seed456,30,23,76.66666666666667
+Ministral 8B,singer,+5 tables,distractors_5_seed123,30,24,80.0
+Ministral 8B,singer,+5 tables,distractors_5_seed42,30,24,80.0
+Ministral 8B,singer,+5 tables,distractors_5_seed456,30,24,80.0
+Ministral 8B,singer,Clean,clean,30,23,76.66666666666667
+Ministral 8B,singer,Renamed tables,renamed_tables,30,23,76.66666666666667
+Ministral 8B,student_transcripts_tracking,+10 tables,distractors_10_seed123,78,40,51.28205128205128
+Ministral 8B,student_transcripts_tracking,+10 tables,distractors_10_seed42,78,38,48.717948717948715
+Ministral 8B,student_transcripts_tracking,+10 tables,distractors_10_seed456,78,37,47.43589743589743
+Ministral 8B,student_transcripts_tracking,+3 tables,distractors_3_seed123,78,41,52.56410256410257
+Ministral 8B,student_transcripts_tracking,+3 tables,distractors_3_seed42,78,40,51.28205128205128
+Ministral 8B,student_transcripts_tracking,+3 tables,distractors_3_seed456,78,39,50.0
+Ministral 8B,student_transcripts_tracking,+5 tables,distractors_5_seed123,78,42,53.84615384615385
+Ministral 8B,student_transcripts_tracking,+5 tables,distractors_5_seed42,78,39,50.0
+Ministral 8B,student_transcripts_tracking,+5 tables,distractors_5_seed456,78,41,52.56410256410257
+Ministral 8B,student_transcripts_tracking,Clean,clean,78,40,51.28205128205128
+Ministral 8B,student_transcripts_tracking,Renamed tables,renamed_tables,78,43,55.12820512820513
+Ministral 8B,tvshow,+10 tables,distractors_10_seed123,62,43,69.35483870967742
+Ministral 8B,tvshow,+10 tables,distractors_10_seed42,62,42,67.74193548387096
+Ministral 8B,tvshow,+10 tables,distractors_10_seed456,62,42,67.74193548387096
+Ministral 8B,tvshow,+3 tables,distractors_3_seed123,62,43,69.35483870967742
+Ministral 8B,tvshow,+3 tables,distractors_3_seed42,62,42,67.74193548387096
+Ministral 8B,tvshow,+3 tables,distractors_3_seed456,62,42,67.74193548387096
+Ministral 8B,tvshow,+5 tables,distractors_5_seed123,62,41,66.12903225806451
+Ministral 8B,tvshow,+5 tables,distractors_5_seed42,62,41,66.12903225806451
+Ministral 8B,tvshow,+5 tables,distractors_5_seed456,62,40,64.51612903225806
+Ministral 8B,tvshow,Clean,clean,62,44,70.96774193548387
+Ministral 8B,tvshow,Renamed tables,renamed_tables,62,23,37.096774193548384
+Ministral 8B,voter_1,+10 tables,distractors_10_seed123,15,12,80.0
+Ministral 8B,voter_1,+10 tables,distractors_10_seed42,15,12,80.0
+Ministral 8B,voter_1,+10 tables,distractors_10_seed456,15,13,86.66666666666667
+Ministral 8B,voter_1,+3 tables,distractors_3_seed123,15,12,80.0
+Ministral 8B,voter_1,+3 tables,distractors_3_seed42,15,12,80.0
+Ministral 8B,voter_1,+3 tables,distractors_3_seed456,15,13,86.66666666666667
+Ministral 8B,voter_1,+5 tables,distractors_5_seed123,15,12,80.0
+Ministral 8B,voter_1,+5 tables,distractors_5_seed42,15,11,73.33333333333333
+Ministral 8B,voter_1,+5 tables,distractors_5_seed456,15,13,86.66666666666667
+Ministral 8B,voter_1,Clean,clean,15,13,86.66666666666667
+Ministral 8B,voter_1,Renamed tables,renamed_tables,15,13,86.66666666666667
+Ministral 8B,world_1,+10 tables,distractors_10_seed123,120,67,55.833333333333336
+Ministral 8B,world_1,+10 tables,distractors_10_seed42,120,67,55.833333333333336
+Ministral 8B,world_1,+10 tables,distractors_10_seed456,120,67,55.833333333333336
+Ministral 8B,world_1,+3 tables,distractors_3_seed123,120,73,60.83333333333333
+Ministral 8B,world_1,+3 tables,distractors_3_seed42,120,74,61.66666666666667
+Ministral 8B,world_1,+3 tables,distractors_3_seed456,120,70,58.333333333333336
+Ministral 8B,world_1,+5 tables,distractors_5_seed123,120,71,59.166666666666664
+Ministral 8B,world_1,+5 tables,distractors_5_seed42,120,70,58.333333333333336
+Ministral 8B,world_1,+5 tables,distractors_5_seed456,120,73,60.83333333333333
+Ministral 8B,world_1,Clean,clean,120,70,58.333333333333336
+Ministral 8B,world_1,Renamed tables,renamed_tables,120,48,40.0
+Ministral 8B,wta_1,+10 tables,distractors_10_seed123,62,38,61.29032258064516
+Ministral 8B,wta_1,+10 tables,distractors_10_seed42,62,36,58.06451612903226
+Ministral 8B,wta_1,+10 tables,distractors_10_seed456,62,38,61.29032258064516
+Ministral 8B,wta_1,+3 tables,distractors_3_seed123,62,43,69.35483870967742
+Ministral 8B,wta_1,+3 tables,distractors_3_seed42,62,38,61.29032258064516
+Ministral 8B,wta_1,+3 tables,distractors_3_seed456,62,42,67.74193548387096
+Ministral 8B,wta_1,+5 tables,distractors_5_seed123,62,37,59.67741935483871
+Ministral 8B,wta_1,+5 tables,distractors_5_seed42,62,37,59.67741935483871
+Ministral 8B,wta_1,+5 tables,distractors_5_seed456,62,39,62.903225806451616
+Ministral 8B,wta_1,Clean,clean,62,39,62.903225806451616
+Ministral 8B,wta_1,Renamed tables,renamed_tables,62,38,61.29032258064516
